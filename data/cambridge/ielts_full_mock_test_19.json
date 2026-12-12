@@ -1,0 +1,2009 @@
+{
+  "title": "IELTS Full Mock Test 19",
+  "description": "To‘liq IELTS Academic mock test: Listening, Reading va Writing.",
+  "exam_type": "mock",
+  "price": 0,
+  "duration_minutes": 170,
+  "is_active": true,
+  "sections": [
+    {
+      "title": "Listening",
+      "section_type": "listening",
+      "order": 1,
+      "duration_minutes": 40,
+      "audio_file": "../../TESTLAR/14/listening19.mp3",
+      "notes": {
+        "1": "<div class=\"notes-table-wrap\"><table class=\"notes-table\">\n<tr><td>Customer name:</td><td>Andrew Smith</td></tr>\n<tr><td>Policy number:</td><td>[[1]]</td></tr>\n<tr><td>Email address:</td><td>asmith@fastmail.com</td></tr>\n<tr><td>Date of birth:</td><td>[[2]] 1972</td></tr>\n<tr><td>Previous claims in last 3 years:</td><td>stolen [[3]] (last year)</td></tr>\n<tr><td>New claim:</td><td>laptop</td></tr>\n<tr><td>Where purchased:</td><td>[[4]]</td></tr>\n<tr><td>Approximate value:</td><td>£ [[5]]</td></tr>\n<tr><td>Description of damage:</td><td>the laptop's [[6]] doesn't work</td></tr>\n<tr><td>Item is for:</td><td>[[7]] use</td></tr>\n<tr><td>Description of accident:</td><td>The client was on a [[8]] when the accident happened.<br>The laptop was on a [[9]] and a box fell on it.</td></tr>\n<tr><td>Action to be taken:</td><td>Client to obtain a [[10]] about the damage from a dealer</td></tr>\n</table></div>",
+        "31": "<p><strong>The tree</strong></p>\n<ul>\n<li>grows on Rote, an Indonesian island</li>\n<li>is known as the tree of life</li>\n<li>produces delicious juice</li>\n<li>has a fruit resembling a [[31]] (female trees only)</li>\n</ul>\n<p><strong>People climbing the tree</strong></p>\n<ul>\n<li>fix [[32]] to the tree trunks to help them climb</li>\n<li>keep their tools attached to a [[33]]</li>\n<li>often own particular trees</li>\n<li>contribute to the upkeep of the communal fence</li>\n</ul>\n<p><strong>Using the juice</strong></p>\n<ul>\n<li>quickly becomes [[34]] if left unprocessed</li>\n<li>a concentrated form of it is drunk in the rainy season</li>\n<li>it can be made into sugary [[35]]</li>\n</ul>\n<p><strong>Using other parts of the tree</strong></p>\n<p>The leaf is used:</p>\n<ul>\n<li>to make containers, bags and roofing</li>\n<li>as garden [[36]]</li>\n<li>for brightly decorated hats worn at a [[37]]</li>\n<li>for a musical instrument which sounds like a [[38]]</li>\n</ul>\n<ul>\n<li>The stalk is used to make [[39]]</li>\n<li>The trunk is used in the construction of [[40]]</li>\n</ul>"
+      },
+      "content": "",
+      "questions": [
+        {
+          "order": 1,
+          "text": "[Corton Insurance – New claim form] Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.\nPolicy number: ___",
+          "question_type": "gap_fill",
+          "correct_answer": "WX717435T/WX 717435T/WX 717 435T/WX717 435T",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "Date of birth: ___ 1972",
+          "question_type": "gap_fill",
+          "correct_answer": "April 30th/30th April/30 April/April 30/30.04/30/04",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 3,
+          "text": "Previous claims in last 3 years: stolen ___ (last year)",
+          "question_type": "gap_fill",
+          "correct_answer": "bike/bicycle",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 4,
+          "text": "Where purchased: ___",
+          "question_type": "gap_fill",
+          "correct_answer": "Compucan",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 5,
+          "text": "Approximate value: £___",
+          "question_type": "gap_fill",
+          "correct_answer": "560",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 6,
+          "text": "Description of damage: the laptop's ___ doesn't work",
+          "question_type": "gap_fill",
+          "correct_answer": "keyboard",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 7,
+          "text": "Item is for: ___ use",
+          "question_type": "gap_fill",
+          "correct_answer": "family",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 8,
+          "text": "Description of accident: the client was on a ___ when the accident happened",
+          "question_type": "gap_fill",
+          "correct_answer": "train",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 9,
+          "text": "The laptop was on a ___ and a box fell on it",
+          "question_type": "gap_fill",
+          "correct_answer": "seat",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 10,
+          "text": "Action to be taken: client to obtain a ___ about the damage from a dealer",
+          "question_type": "gap_fill",
+          "correct_answer": "report",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 11,
+          "text": "[Forest Lake Campsite] Label the map. Write the correct letter, A-H, next to Questions 11-16.\nToilet block",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 12,
+          "text": "Shower block",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 13,
+          "text": "Tent site",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 14,
+          "text": "Cabins",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 15,
+          "text": "Barbecue area",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 16,
+          "text": "Bike trail",
+          "question_type": "matching",
+          "correct_answer": "H",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 17,
+          "text": "Choose TWO letters, A-E.\nWhich TWO items is it recommended that campers bring?",
+          "question_type": "mcq",
+          "correct_answer": "A/E",
+          "options": [
+            {
+              "key": "A",
+              "text": "earplugs"
+            },
+            {
+              "key": "B",
+              "text": "sunscreen"
+            },
+            {
+              "key": "C",
+              "text": "swimming toy"
+            },
+            {
+              "key": "D",
+              "text": "torch"
+            },
+            {
+              "key": "E",
+              "text": "boots"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 18,
+          "text": "Select the second answer.",
+          "question_type": "mcq",
+          "correct_answer": "A/E",
+          "options": [
+            {
+              "key": "A",
+              "text": "earplugs"
+            },
+            {
+              "key": "B",
+              "text": "sunscreen"
+            },
+            {
+              "key": "C",
+              "text": "swimming toy"
+            },
+            {
+              "key": "D",
+              "text": "torch"
+            },
+            {
+              "key": "E",
+              "text": "boots"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 19,
+          "text": "Choose TWO letters, A-E.\nWhich are the TWO most popular concert items, according to the organiser?",
+          "question_type": "mcq",
+          "correct_answer": "B/D",
+          "options": [
+            {
+              "key": "A",
+              "text": "acting"
+            },
+            {
+              "key": "B",
+              "text": "dancing"
+            },
+            {
+              "key": "C",
+              "text": "poetry recital"
+            },
+            {
+              "key": "D",
+              "text": "singing"
+            },
+            {
+              "key": "E",
+              "text": "storytelling"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 20,
+          "text": "Select the second answer.",
+          "question_type": "mcq",
+          "correct_answer": "B/D",
+          "options": [
+            {
+              "key": "A",
+              "text": "acting"
+            },
+            {
+              "key": "B",
+              "text": "dancing"
+            },
+            {
+              "key": "C",
+              "text": "poetry recital"
+            },
+            {
+              "key": "D",
+              "text": "singing"
+            },
+            {
+              "key": "E",
+              "text": "storytelling"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 21,
+          "text": "[Dolphin presentation] Choose the correct letter, A, B or C.\nWhat is the students' purpose in mentioning the way dolphins make sounds?",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "to show comparison with human speech"
+            },
+            {
+              "key": "B",
+              "text": "to show the unusual anatomy of a dolphin's head"
+            },
+            {
+              "key": "C",
+              "text": "to show recent developments in understanding the meaning of the sounds"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 22,
+          "text": "According to Fran, Hector's dolphins are unaffected by",
+          "question_type": "mcq",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "tourist numbers."
+            },
+            {
+              "key": "B",
+              "text": "the threat from fishing nets."
+            },
+            {
+              "key": "C",
+              "text": "their slow breeding rate."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 23,
+          "text": "The New Zealand Government set up a marine sanctuary",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "because of public pressure."
+            },
+            {
+              "key": "B",
+              "text": "as a result of scientific research."
+            },
+            {
+              "key": "C",
+              "text": "to protect a dolphin feeding ground."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 24,
+          "text": "Where is the largest population of Hector's dolphins in New Zealand?",
+          "question_type": "mcq",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the east coast"
+            },
+            {
+              "key": "B",
+              "text": "Southland"
+            },
+            {
+              "key": "C",
+              "text": "the west coast"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 25,
+          "text": "Which special characteristic does each of the following types of dolphins have? Write the correct letter, A-H.\nCommon dolphins",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "swim along behind boats"
+            },
+            {
+              "key": "B",
+              "text": "swim in unusually large groups"
+            },
+            {
+              "key": "C",
+              "text": "live along New Zealand's entire coastline"
+            },
+            {
+              "key": "D",
+              "text": "swim beneath slow-moving boats"
+            },
+            {
+              "key": "E",
+              "text": "tend to be solitary"
+            },
+            {
+              "key": "F",
+              "text": "live only off New Zealand's northwest coast"
+            },
+            {
+              "key": "G",
+              "text": "are the second largest dolphin species in New Zealand"
+            },
+            {
+              "key": "H",
+              "text": "are seen mostly in Kaikoura"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 26,
+          "text": "Dusky dolphins",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "swim along behind boats"
+            },
+            {
+              "key": "B",
+              "text": "swim in unusually large groups"
+            },
+            {
+              "key": "C",
+              "text": "live along New Zealand's entire coastline"
+            },
+            {
+              "key": "D",
+              "text": "swim beneath slow-moving boats"
+            },
+            {
+              "key": "E",
+              "text": "tend to be solitary"
+            },
+            {
+              "key": "F",
+              "text": "live only off New Zealand's northwest coast"
+            },
+            {
+              "key": "G",
+              "text": "are the second largest dolphin species in New Zealand"
+            },
+            {
+              "key": "H",
+              "text": "are seen mostly in Kaikoura"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 27,
+          "text": "Hector's dolphins",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "swim along behind boats"
+            },
+            {
+              "key": "B",
+              "text": "swim in unusually large groups"
+            },
+            {
+              "key": "C",
+              "text": "live along New Zealand's entire coastline"
+            },
+            {
+              "key": "D",
+              "text": "swim beneath slow-moving boats"
+            },
+            {
+              "key": "E",
+              "text": "tend to be solitary"
+            },
+            {
+              "key": "F",
+              "text": "live only off New Zealand's northwest coast"
+            },
+            {
+              "key": "G",
+              "text": "are the second largest dolphin species in New Zealand"
+            },
+            {
+              "key": "H",
+              "text": "are seen mostly in Kaikoura"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 28,
+          "text": "Maui's dolphins",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": "swim along behind boats"
+            },
+            {
+              "key": "B",
+              "text": "swim in unusually large groups"
+            },
+            {
+              "key": "C",
+              "text": "live along New Zealand's entire coastline"
+            },
+            {
+              "key": "D",
+              "text": "swim beneath slow-moving boats"
+            },
+            {
+              "key": "E",
+              "text": "tend to be solitary"
+            },
+            {
+              "key": "F",
+              "text": "live only off New Zealand's northwest coast"
+            },
+            {
+              "key": "G",
+              "text": "are the second largest dolphin species in New Zealand"
+            },
+            {
+              "key": "H",
+              "text": "are seen mostly in Kaikoura"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 29,
+          "text": "Orcas",
+          "question_type": "matching",
+          "correct_answer": "H",
+          "options": [
+            {
+              "key": "A",
+              "text": "swim along behind boats"
+            },
+            {
+              "key": "B",
+              "text": "swim in unusually large groups"
+            },
+            {
+              "key": "C",
+              "text": "live along New Zealand's entire coastline"
+            },
+            {
+              "key": "D",
+              "text": "swim beneath slow-moving boats"
+            },
+            {
+              "key": "E",
+              "text": "tend to be solitary"
+            },
+            {
+              "key": "F",
+              "text": "live only off New Zealand's northwest coast"
+            },
+            {
+              "key": "G",
+              "text": "are the second largest dolphin species in New Zealand"
+            },
+            {
+              "key": "H",
+              "text": "are seen mostly in Kaikoura"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 30,
+          "text": "Bottle-nose dolphins",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "swim along behind boats"
+            },
+            {
+              "key": "B",
+              "text": "swim in unusually large groups"
+            },
+            {
+              "key": "C",
+              "text": "live along New Zealand's entire coastline"
+            },
+            {
+              "key": "D",
+              "text": "swim beneath slow-moving boats"
+            },
+            {
+              "key": "E",
+              "text": "tend to be solitary"
+            },
+            {
+              "key": "F",
+              "text": "live only off New Zealand's northwest coast"
+            },
+            {
+              "key": "G",
+              "text": "are the second largest dolphin species in New Zealand"
+            },
+            {
+              "key": "H",
+              "text": "are seen mostly in Kaikoura"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 31,
+          "text": "[The Lontar Palm] Complete the notes. Write ONE WORD ONLY for each answer.\nhas a fruit resembling a ___ (female trees only)",
+          "question_type": "gap_fill",
+          "correct_answer": "coconut",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 32,
+          "text": "fix ___ to the tree trunks to help them climb",
+          "question_type": "gap_fill",
+          "correct_answer": "stones",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 33,
+          "text": "keep their tools attached to a ___",
+          "question_type": "gap_fill",
+          "correct_answer": "belt",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 34,
+          "text": "quickly becomes ___ if left unprocessed",
+          "question_type": "gap_fill",
+          "correct_answer": "sour",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 35,
+          "text": "It can be made into sugary ___",
+          "question_type": "gap_fill",
+          "correct_answer": "biscuits",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 36,
+          "text": "The leaf is used as garden ___",
+          "question_type": "gap_fill",
+          "correct_answer": "fertiliser/fertilizer",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 37,
+          "text": "for brightly decorated hats worn at a ___",
+          "question_type": "gap_fill",
+          "correct_answer": "celebration",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 38,
+          "text": "for a musical instrument which sounds like a ___",
+          "question_type": "gap_fill",
+          "correct_answer": "harp",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 39,
+          "text": "The stalk is used to make ___",
+          "question_type": "gap_fill",
+          "correct_answer": "ropes/rope",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 40,
+          "text": "The trunk is used in the construction of ___",
+          "question_type": "gap_fill",
+          "correct_answer": "houses/homes",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        }
+      ],
+      "question_images": {
+        "11": "images/mock_test_19_campsite_map.jpg"
+      }
+    },
+    {
+      "title": "Reading",
+      "section_type": "reading",
+      "order": 2,
+      "duration_minutes": 60,
+      "notes": {
+        "7": "<p>Early European travellers gave accounts of various rubber objects in use in Central and South America, and these accounts created interest in the commercial exploitation of rubber. In 1818, [[7]] was produced using rubber, and in 1820 a machine was invented for recycling [[8]] of rubber. Over the next few years, other attempts were made to improve rubber, but some problems remained. For example, rubber products smelt bad when they were dissolved, and could turn either soft or [[9]] depending on the temperature.</p>\n<p>However, in 1839 a new process to [[10]] the substance greatly increased its potential. For example, rubber was used in the creation of the [[11]] that were used in industry during the Industrial Revolution. Then in 1888 the [[12]] was developed, and a few years later the [[13]] of the motor car began.</p>",
+        "20": "<p>Even when people attempt to be [[20]], they experience 'decision fatigue' if they make several decisions in a row. They are not aware of how [[21]] they are, but it is increasingly more difficult for their brains to make decisions as the day progresses. After making many decisions in one day, the brain seeks [[22]] in order to conserve energy. The person may fail to consider the consequences of their decision or not make a decision at all. Avoiding decisions reduces the immediate strain but can cause difficulties later.</p>",
+        "33": "<p>Everett believes that a group's language is a product of their [[33]] and thus language is infinitely varied. During the time he spent living among them, he observed that the Pirahã only place value on the [[34]] and have no [[35]] to describe completed events. Similarly, the types of names they use reflect the fact that they do not celebrate [[36]].</p>\n<div class=\"summary-word-bank\"><span><strong>A</strong> present</span><span><strong>B</strong> past</span><span><strong>C</strong> time</span><span><strong>D</strong> future</span><span><strong>E</strong> culture</span><span><strong>F</strong> grammar</span><span><strong>G</strong> art</span><span><strong>H</strong> individuality</span><span><strong>I</strong> children</span></div>"
+      },
+      "content": "<h2>Rubber</h2><p><em>T and W Musgrove discuss the origins and early uses of rubber</em></p><p>The plants that produce rubber are spread right across the globe, and grow in many different habitats. One might think it likely, therefore, that humankind has known about rubber for thousands of years. Yet, unlike other crops of economic importance, rubber led a relatively anonymous life until the last 150 years or so. The Indians of South America appear to be the first people to have understood the properties of rubber, and the Aztecs of what is now Mexico were the first to be recorded using the substance; a wall painting dating back to the sixth century depicts a scene of a tributary offering of crude rubber. With the arrival of Columbus in the Americas and the resulting Spanish influx, further evidence starts to appear concerning the Native American use of rubber. Antonio de Herrera y Tordesillas describes a ritual game played with a rubber ball at the court of the Aztec Emperor Montezuma II, and the Mayan and Toltec people are known to have taken part in similar activities. Rubber was also used to make raincoats, shoes, jars, torches and musical instruments, all of which must have been made from the indigenous Castilla elastica, as the Para plant now favoured for rubber cultivation does not grow in the Mexican region.</p><p>The first description of latex (liquid rubber) extraction is made by Juan de Torquemada, who noted that if a receptacle was not at hand the Native Americans would place the latex on their bodies to allow it to solidify. However, no real interest in rubber was shown by any European until Charles de la Condamine, a French mathematician, published an account of his journey to South America in 1735. The journey was undertaken on behalf of the Paris Academy of Sciences to measure an arc of the meridian line on the equator, but the journey home was to turn out to be more significant than the true purpose of the trip. Condamine explored Brazil and Peru and discovered how the local people used one single piece of coagulated latex to make boots. The boots were impervious to water and, when smoked, looked like real leather. In 1747 the first description of the rubber tree and latex tapping was made by a military engineer and amateur botanist, Francois Fresneau, who was posted to French Guiana. The publications of Condamine and Fresneau created considerable excitement among French scientists, and an attempt was made to discover a solvent that could turn the crude rubber into a substance for commercial exploitation.</p><p>In 1818 a British medical student named James Syme first used rubber to make waterproof cloth. Another early use of the substance was as an eraser of pencil marks, hence the name ‘rubber’. This was complemented by balloons, rubber bands, braces, boots for the army and other ideas that met with varying degrees of success. In 1820 Thomas Hancock, an English manufacturer of rubber goods such as driving belts, industrial rollers and rubber hoses, invented a machine he called the ‘pickle’, which chewed up waste strips for re-use. It was discovered that the masticated rubber was more malleable, while maintaining much of its elasticity. In Scotland at the same time Charles Mackintosh had discovered a way of using rubber as waterproofing material, by a process he patented in 1823. Hancock and Mackintosh joined forces in 1834, and three years later Hancock invented a machine for spreading rubber onto material.</p><p>Despite their beneficial qualities, such as waterproofing, rubber goods were still not particularly popular as they had some major flaws, including the fact that they dissolved malodorously. They also became pliant when warm and rigid when cold. Then in 1839 the American Charles Goodyear discovered that it was possible to stabilise rubber by mixing it with sulphur while exposing it to heat – a process he called vulcanisation – and the full versatility of this extraordinary substance became apparent.</p><p>Rubber goods could now be manufactured which had all the beneficial qualities of the material, such as durability, elasticity and variability, but which were not sticky, soluble or governed by the vagaries of the weather. The economic potential of rubber was now clearly evident. It played an important role in the Industrial Revolution, being employed in the steam engines found in factories, mills, mines and railways. It made a triumphant entrance as a new and innovative material at the Great Exhibition of 1851, where shoes, airbeds, furniture and clothing made out of newly improved rubber were proudly displayed.</p><p>One of the most important rubber inventions was made in 1888, when an Irishman called John Boyd Dunlop produced the first pneumatic tyre. Solid rubber tyres had been used for the previous 18 years, but Dunlop’s new design, which he updated in 1890, immediately became popular. In 1895 Dunlop’s tyres were first used in motor cars, and with the mass production of cars just over the horizon the rubber industry had never looked healthier. The import levels of rubber over the nineteenth century bear witness to its irrepressible rise. In 1830 Britain had imported just 211kg of crude rubber. This had risen to 10,000kg in 1857, and by 1874 levels were just under six times as much again.</p><h2>Decision Fatigue</h2><p><em>‘Decision fatigue’ helps explain why ordinarily sensible people avoid making decisions or are easily persuaded to make the wrong decisions when they are tired. Yet few people are conscious of it, and researchers are only beginning to understand why it happens</em></p><p><strong>A</strong>&nbsp;&nbsp;No matter how rational people try to be, they can’t make decision after decision without paying a biological price. This ‘decision fatigue’ is different from ordinary physical fatigue, people are not conscious of being tired, but nevertheless they are low on energy. The more choices one makes throughout the day, the harder it becomes for the brain, and eventually it looks for shortcuts: either to act impulsively instead of expending the energy to think through the possible results, or the ultimate energy saver: do nothing. Avoiding a decision often creates bigger problems in the long run, but for the moment it eases the mental strain.</p><p><strong>B</strong>&nbsp;&nbsp;Decision fatigue involves a phenomenon called ego depletion, a term coined by social psychologist Roy F. Baumeister. His research demonstrated that there is a finite store of mental stamina for exerting self-control. For example, when people fended off the temptation to eat freshly baked biscuits, they were then less able to resist other temptations. When they tried to resist the urge to cry during a sad movie, afterwards they gave up more quickly on tasks requiring self-discipline, such as working on a geometry puzzle. The experiments confirmed the 19th-century notion of willpower being like a muscle that became tired with use; something which could be conserved by avoiding temptation.</p><p><strong>C</strong>&nbsp;&nbsp;Decision fatigue leaves people vulnerable to marketers who know how to time their sales, as Jonathan Levav demonstrated. He visited a tailor to have a suit made for his wedding and began going through the choices of fabric, buttons and so forth and when he got through the third pile of fabric samples. Levav recalls, ‘I couldn’t tell the choices apart anymore. After a while my only response to the tailor became, ‘What do you recommend?’ Levav put the experience to use in an experiment conducted at German car dealerships, where real customers had to choose among four styles of gearshift knobs, 25 configurations of the engine and gearbox and a palette of 56 colours for the interior. As they started picking features, customers would carefully weigh the choices, but as decision fatigue set in they would start settling for the default option. By manipulating the order of the car buyers’ choices, the researchers found that customers would end up paying more.</p><p><strong>D</strong>&nbsp;&nbsp;Similarly, sweet snacks are featured prominently at cash registers at most supermarkets. With their willpower reduced after shopping, people are especially vulnerable to sweet drinks and snacks. While supermarkets figured this out a long time ago, only recently did researchers discover why. Baumeister’s research team tested the notion that people fight off temptation best by indulging in just a little of it, finding that a delicious, thick milkshake strengthened willpower by helping people perform better than expected on their next task. However, the experiment also included a control group who drank a tasteless low-fat dairy beverage. It provided them with no pleasure, yet it produced similar improvements in self-control. Baumeister concluded that even the tasteless drink had worked because the brain, like the rest of the body, derived energy from glucose, the simple sugar manufactured from all kinds of foods including milk.</p><p><strong>E</strong>&nbsp;&nbsp;To establish cause and effect, researchers at Baumeister’s lab tried refuelling the brain in experiments involving lemonade mixed either with sugar or with a diet sweetener. The sugary lemonade provided a burst of glucose, the effects of which could be observed immediately in the lab; the sugarless sweeteners tasted similar but did not contain the glucose. Again and again, the sugar restored willpower, but the artificial sweetener had no effect. The glucose would mitigate the ego depletion and sometimes completely reverse it, improving self-control and the quality of decisions: the subjects resisted irrational bias when making choices and, when making financial decisions, they were more likely to choose the better long-term strategy instead of going for a quick payoff.</p><p><strong>F</strong>&nbsp;&nbsp;However, some brain researchers had reservations about the glucose connection. Todd Heatherton, a pioneer of social neuroscience, believed in ego depletion but didn&#x27;t see how this process could be caused simply by variations in glucose levels. To observe the process, and to see if it could be reversed by glucose, Heatherton&#x27;s team recorded images of the brains of 45 people who were on a low calorie diet as they reacted to pictures of food. Next, these dieters watched a comedy video while forcing themselves to suppress their laughter - thereby draining mental energy and inducing ego depletion. When they were again shown pictures of food, further brain scans revealed more activity in the brain&#x27;s reward centre and a decrease in the amygdala, which helps control impulses. The food&#x27;s appeal, in other words, registered more strongly while impulse control weakened. What surprised Heatherton was that administering glucose completely reversed the brain changes brought about by ego depletion.</p><p><strong>G</strong>&nbsp;&nbsp;‘Good decision-making is not a trait of the person,’ Baumeister says. ‘It&#x27;s a state that fluctuates.’ His studies show that people with the best self-control are the ones who avoid temptations, and who establish habits that eliminate the mental effort of making choices. Instead of counting on willpower all day, they conserve it so that it&#x27;s available for important decisions. ‘Even the wisest people won&#x27;t make good choices when they&#x27;re not rested and their glucose is low,’ Baumeister notes. If a decision must be made late in the afternoon or in the evening, they know not to do it on an empty stomach. The best decision-makers, according to Baumeister, ‘are the ones who know when not to trust themselves.’</p><h2>The Pirahã people of Brazil</h2><p><em>The Pirahã language has stirred up debate among experts</em></p><p>The Pirahã tribe live deep in Brazil&#x27;s Amazon forest, and their language is hotly debated by linguists. Since 1977, the ethnologist Daniel Everett has spent a total of seven years living with the Pirahã and has committed his career to studying their puzzling speech. Indeed, he was uncertain for so long about what he was actually hearing while living among the Pirahã that he waited nearly three decades before publishing his findings.</p><p>The debate over the Pirahã language goes right to the core of the riddle regarding how Homo sapiens managed to develop vocal communication. Although bees dance, birds sing and whales even sing with syntax*, human language is unique, if only for the reason that it enables humans to piece together never-before-constructed thoughts, and be infinitely imaginative - think of Shakespeare&#x27;s plays or Einstein&#x27;s theory of relativity.</p><p>Linguistics generally focuses on what features all human languages have in common, but the Pirahã language departs from what some academics have long maintained are essential and inalienable features of all human languages. Most of all, it may be unique for not employing subordinate clauses. Instead of saying, &#x27;When I have finished eating, I will speak to you,&#x27; the Pirahã say, &#x27;I finish eating, I speak with you.&#x27; Equally perplexing, the Pirahã appear not to use numbers.</p><p>During the time he spent with them, Everett never heard words like &#x27;all&#x27;, &#x27;every&#x27; and &#x27;more&#x27;. There is one word, &#x27;hoi&#x27;, that comes close to the numeral 1, but it can also mean &#x27;small&#x27;. And they were never observed to count without language, on their fingers for example, in order to determine important tasks in village life like how many pieces of meat to grill.</p><p>Everett&#x27;s findings among the Pirahã have brought new life to a controversial theory by the linguist Benjamin Whorf, who suggested that people are only capable of constructing thoughts for which they possess actual words. Or to put it another way, because they have no words for numbers, they cannot even begin to understand the concept of numbers or arithmetic.</p><p>The Warlpiri language - spoken by a group of Australian Aborigines - like that of the Pirahã, features only the most rudimentary system of counting. However, the Warlpiri people had no difficulty counting farther than three in a foreign language, in this case English, but when Everett attempted to teach the Pirahã how to count in Portuguese like other Brazilians, not a single person could count to 10.</p><p>Everett is at pains to point out that the Pirahã are not unintelligent, for their thinking is not any slower than that of the average university student. And although they reside in a remote part of the forest, they do not live in complete genetic isolation, but mix with people from the surrounding populations and share similar intellectual capacities with their neighbours whose languages do contain numbers.</p><p>Eventually, after some 30 years of research, Everett has come up with a surprising explanation for the peculiarities of the Pirahã language. Language, he believes, is created by a people&#x27;s way of life, their belief system and values. In this way, variety in human language is almost limitless, a function of the human capacity to live in different ways, such as in the forest. What Everett&#x27;s research has revealed is that the central tenet of the Pirahã culture is to live in the here and now. The only thing of importance that is worth communicating to others is what is being experienced at that very moment, though this can often be described with great care and detail. In consequence, the language has no means to conjugate verbs in order to describe &#x27;yesterday&#x27; or &#x27;last week&#x27; or &#x27;when I was a child&#x27;. Their very literal view of the world curtails abstract thought, and many features taken for granted among other peoples are absent among the Pirahã, such as a creation myth, story telling and painting. One manifestation of their beliefs is that by tradition the names they give their children are not particularly imaginative. Often they are named after other members of the tribe with whom they share similar character traits. Standing out or being different is not encouraged by the Pirahã, and this is reflected in their perhaps colourless choice of names.</p><p>Everett anticipated that these findings would be controversial and the reaction came as expected. Until this point, many linguists had defended the theories of Noam Chomsky, according to which all human languages have a universal grammar. What exactly makes up this universal grammar is the subject of debate, but at its heart is the concept of &#x27;recursion&#x27;, which is defined as replication of a structure within its single parts. Without it, humans would not be able to view separate thoughts as subordinate parts of a complex whole. And, most pertinent to Everett&#x27;s work, there would not be subordinate clauses, which are responsible for translating the concept of recursion into grammar. But if the Pirahã do not form subordinate clauses, then recursion cannot explain the uniqueness of human language, and this would negate Chomsky&#x27;s theories.</p><p>The logical way forward now would be to try to prove that the Pirahã can think in a recursive fashion. The only problem is, nobody can confirm or deny Everett&#x27;s observations since no other researcher can speak Pirahã as well as he does. Despite this, several researchers - including two of Chomsky&#x27;s colleagues - will soon travel to Brazil to check his claims. My concern is that soon the Pirahã will simply become one more scientific oddity with every aspect of their lives being exploited and analysed.</p>",
+      "questions": [
+        {
+          "order": 1,
+          "text": "[Rubber] Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\nRubber plants grow only in certain regions of the world.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "Rubber was extracted in Mexico as early as the sixth century.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 3,
+          "text": "Rubber from the Castilla elastica plant is of poorer quality than that from the Para plant.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 4,
+          "text": "A French mathematician inspired real interest in rubber amongst Europeans.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 5,
+          "text": "The process of vulcanisation was discovered by accident.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 6,
+          "text": "Imports of crude rubber into Britain fell during the nineteenth century.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 7,
+          "text": "[The Commercial Development of Rubber] Complete the summary. Choose NO MORE THAN THREE WORDS from the passage for each answer.\nIn 1818, ___ was produced using rubber",
+          "question_type": "gap_fill",
+          "correct_answer": "waterproof cloth",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 8,
+          "text": "in 1820 a machine was invented for recycling ___ of rubber",
+          "question_type": "gap_fill",
+          "correct_answer": "waste strips",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 9,
+          "text": "could turn either soft or ___ depending on the temperature",
+          "question_type": "gap_fill",
+          "correct_answer": "rigid",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 10,
+          "text": "in 1839 a new process to ___ the substance greatly increased its potential",
+          "question_type": "gap_fill",
+          "correct_answer": "stabilise/stabilize",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 11,
+          "text": "rubber was used in the creation of the ___ that were used in industry",
+          "question_type": "gap_fill",
+          "correct_answer": "steam engines",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 12,
+          "text": "in 1888 the ___ was developed",
+          "question_type": "gap_fill",
+          "correct_answer": "pneumatic tyre/pneumatic tire/first pneumatic tyre",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 13,
+          "text": "a few years later the ___ of the motor car began",
+          "question_type": "gap_fill",
+          "correct_answer": "mass production",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 14,
+          "text": "[Decision Fatigue] Reading Passage 2 has seven sections, A-G. Which section contains the following information?\nresearch in which two substances that tasted alike had different effects on the subjects",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "Section A"
+            },
+            {
+              "key": "B",
+              "text": "Section B"
+            },
+            {
+              "key": "C",
+              "text": "Section C"
+            },
+            {
+              "key": "D",
+              "text": "Section D"
+            },
+            {
+              "key": "E",
+              "text": "Section E"
+            },
+            {
+              "key": "F",
+              "text": "Section F"
+            },
+            {
+              "key": "G",
+              "text": "Section G"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 15,
+          "text": "an instance where controlling emotions while viewing something upsetting led to a lack of perseverance in other activities",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Section A"
+            },
+            {
+              "key": "B",
+              "text": "Section B"
+            },
+            {
+              "key": "C",
+              "text": "Section C"
+            },
+            {
+              "key": "D",
+              "text": "Section D"
+            },
+            {
+              "key": "E",
+              "text": "Section E"
+            },
+            {
+              "key": "F",
+              "text": "Section F"
+            },
+            {
+              "key": "G",
+              "text": "Section G"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 16,
+          "text": "an explanation of why it is important to eat something before making a decision at the end of the day",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "Section A"
+            },
+            {
+              "key": "B",
+              "text": "Section B"
+            },
+            {
+              "key": "C",
+              "text": "Section C"
+            },
+            {
+              "key": "D",
+              "text": "Section D"
+            },
+            {
+              "key": "E",
+              "text": "Section E"
+            },
+            {
+              "key": "F",
+              "text": "Section F"
+            },
+            {
+              "key": "G",
+              "text": "Section G"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 17,
+          "text": "a reference to a researcher who was not initially convinced of the effect of glucose",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": "Section A"
+            },
+            {
+              "key": "B",
+              "text": "Section B"
+            },
+            {
+              "key": "C",
+              "text": "Section C"
+            },
+            {
+              "key": "D",
+              "text": "Section D"
+            },
+            {
+              "key": "E",
+              "text": "Section E"
+            },
+            {
+              "key": "F",
+              "text": "Section F"
+            },
+            {
+              "key": "G",
+              "text": "Section G"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 18,
+          "text": "an account of research that mirrored an experience the researcher had in his personal life",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Section A"
+            },
+            {
+              "key": "B",
+              "text": "Section B"
+            },
+            {
+              "key": "C",
+              "text": "Section C"
+            },
+            {
+              "key": "D",
+              "text": "Section D"
+            },
+            {
+              "key": "E",
+              "text": "Section E"
+            },
+            {
+              "key": "F",
+              "text": "Section F"
+            },
+            {
+              "key": "G",
+              "text": "Section G"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 19,
+          "text": "an example of how the location of products in a shop can be used to take advantage of 'decision fatigue'",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "Section A"
+            },
+            {
+              "key": "B",
+              "text": "Section B"
+            },
+            {
+              "key": "C",
+              "text": "Section C"
+            },
+            {
+              "key": "D",
+              "text": "Section D"
+            },
+            {
+              "key": "E",
+              "text": "Section E"
+            },
+            {
+              "key": "F",
+              "text": "Section F"
+            },
+            {
+              "key": "G",
+              "text": "Section G"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 20,
+          "text": "[The biological price of decision-making] Complete the summary. Choose ONE WORD ONLY from the passage for each answer.\nEven when people attempt to be ___ , they experience 'decision fatigue'",
+          "question_type": "gap_fill",
+          "correct_answer": "rational",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 21,
+          "text": "They are not aware of how ___ they are",
+          "question_type": "gap_fill",
+          "correct_answer": "tired",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 22,
+          "text": "the brain seeks ___ in order to conserve energy",
+          "question_type": "gap_fill",
+          "correct_answer": "shortcuts",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 23,
+          "text": "Match each statement with the correct researcher, A, B or C. NB You may use any letter more than once.\nThe energy people have for exercising willpower is limited.",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Roy F. Baumeister"
+            },
+            {
+              "key": "B",
+              "text": "Jonathan Levav"
+            },
+            {
+              "key": "C",
+              "text": "Todd Heatherton"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 24,
+          "text": "Even an unpleasant substance had a positive effect on willpower.",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Roy F. Baumeister"
+            },
+            {
+              "key": "B",
+              "text": "Jonathan Levav"
+            },
+            {
+              "key": "C",
+              "text": "Todd Heatherton"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 25,
+          "text": "People's responses to images changed after having to exercise self-control.",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Roy F. Baumeister"
+            },
+            {
+              "key": "B",
+              "text": "Jonathan Levav"
+            },
+            {
+              "key": "C",
+              "text": "Todd Heatherton"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 26,
+          "text": "The sequence of options presented to consumers could be used to the consumers' disadvantage.",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Roy F. Baumeister"
+            },
+            {
+              "key": "B",
+              "text": "Jonathan Levav"
+            },
+            {
+              "key": "C",
+              "text": "Todd Heatherton"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 27,
+          "text": "[The Pirahã people of Brazil] Choose the correct letter, A, B, C or D.\nWhat are we told about Daniel Everett in the first paragraph?",
+          "question_type": "mcq",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "He has lived among the Pirahã since 1977."
+            },
+            {
+              "key": "B",
+              "text": "It took him seven years to learn the Pirahã language."
+            },
+            {
+              "key": "C",
+              "text": "No one would publish his research for three decades."
+            },
+            {
+              "key": "D",
+              "text": "Studying the Pirahã language is the focus of his work."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 28,
+          "text": "Which of the following is the best summary of the second paragraph?",
+          "question_type": "mcq",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Humans are the only species to be linguistically creative."
+            },
+            {
+              "key": "B",
+              "text": "Humans, bees, birds and whales share a characteristic."
+            },
+            {
+              "key": "C",
+              "text": "Human language is not fully understood by scientists."
+            },
+            {
+              "key": "D",
+              "text": "Humans are the only species to use syntax."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 29,
+          "text": "Why does the writer refer to subordinate clauses?",
+          "question_type": "mcq",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "to criticise the general approach of linguistics"
+            },
+            {
+              "key": "B",
+              "text": "to compare two features of the Pirahã language"
+            },
+            {
+              "key": "C",
+              "text": "to explain why the Pirahã language is difficult to learn"
+            },
+            {
+              "key": "D",
+              "text": "to exemplify an unusual feature of the Pirahã language"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 30,
+          "text": "What point does the writer make about the work of Whorf?",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "He thought that numbers were common to all human languages."
+            },
+            {
+              "key": "B",
+              "text": "His theory might be supported by Everett's research."
+            },
+            {
+              "key": "C",
+              "text": "His research enabled him to find a new life among the Pirahã."
+            },
+            {
+              "key": "D",
+              "text": "He predicted that people like the Pirahã would never be found."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 31,
+          "text": "The writer refers to the Warlpiri people in order to",
+          "question_type": "mcq",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "suggest that the Pirahã be taught to count in English."
+            },
+            {
+              "key": "B",
+              "text": "show how tribal peoples learn a foreign language."
+            },
+            {
+              "key": "C",
+              "text": "compare counting in English and Portuguese."
+            },
+            {
+              "key": "D",
+              "text": "illustrate the uniqueness of the Pirahã."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 32,
+          "text": "What is Everett's point about the Pirahã's intellectual capacities?",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Pirahã students have not graduated from universities."
+            },
+            {
+              "key": "B",
+              "text": "He does not want people to criticise their intelligence."
+            },
+            {
+              "key": "C",
+              "text": "Their isolation makes it difficult to evaluate their intelligence."
+            },
+            {
+              "key": "D",
+              "text": "He believes their language is more complex than their neighbours'."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 33,
+          "text": "[Everett's explanation] Complete the summary using the list of words, A-I.\na group's language is a product of their ...",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "present"
+            },
+            {
+              "key": "B",
+              "text": "past"
+            },
+            {
+              "key": "C",
+              "text": "time"
+            },
+            {
+              "key": "D",
+              "text": "future"
+            },
+            {
+              "key": "E",
+              "text": "culture"
+            },
+            {
+              "key": "F",
+              "text": "grammar"
+            },
+            {
+              "key": "G",
+              "text": "art"
+            },
+            {
+              "key": "H",
+              "text": "individuality"
+            },
+            {
+              "key": "I",
+              "text": "children"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 34,
+          "text": "the Pirahã only place value on the ...",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "present"
+            },
+            {
+              "key": "B",
+              "text": "past"
+            },
+            {
+              "key": "C",
+              "text": "time"
+            },
+            {
+              "key": "D",
+              "text": "future"
+            },
+            {
+              "key": "E",
+              "text": "culture"
+            },
+            {
+              "key": "F",
+              "text": "grammar"
+            },
+            {
+              "key": "G",
+              "text": "art"
+            },
+            {
+              "key": "H",
+              "text": "individuality"
+            },
+            {
+              "key": "I",
+              "text": "children"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 35,
+          "text": "and have no ... to describe completed events",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": "present"
+            },
+            {
+              "key": "B",
+              "text": "past"
+            },
+            {
+              "key": "C",
+              "text": "time"
+            },
+            {
+              "key": "D",
+              "text": "future"
+            },
+            {
+              "key": "E",
+              "text": "culture"
+            },
+            {
+              "key": "F",
+              "text": "grammar"
+            },
+            {
+              "key": "G",
+              "text": "art"
+            },
+            {
+              "key": "H",
+              "text": "individuality"
+            },
+            {
+              "key": "I",
+              "text": "children"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 36,
+          "text": "they do not celebrate ...",
+          "question_type": "matching",
+          "correct_answer": "H",
+          "options": [
+            {
+              "key": "A",
+              "text": "present"
+            },
+            {
+              "key": "B",
+              "text": "past"
+            },
+            {
+              "key": "C",
+              "text": "time"
+            },
+            {
+              "key": "D",
+              "text": "future"
+            },
+            {
+              "key": "E",
+              "text": "culture"
+            },
+            {
+              "key": "F",
+              "text": "grammar"
+            },
+            {
+              "key": "G",
+              "text": "art"
+            },
+            {
+              "key": "H",
+              "text": "individuality"
+            },
+            {
+              "key": "I",
+              "text": "children"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 37,
+          "text": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\nEverett was surprised by the way his research was greeted.",
+          "question_type": "mcq",
+          "correct_answer": "NO",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 38,
+          "text": "Chomsky has been critical of Everett's research methodology.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 39,
+          "text": "If 'recursion' as a universal concept is disproved, Chomsky's ideas about language would be wrong.",
+          "question_type": "mcq",
+          "correct_answer": "YES",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 40,
+          "text": "The Pirahã will benefit from their new-found status among academics.",
+          "question_type": "mcq",
+          "correct_answer": "NO",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "section_type": "writing",
+      "order": 3,
+      "duration_minutes": 60,
+      "image": "images/mock_test_19_task1.jpg",
+      "content": "",
+      "questions": [
+        {
+          "order": 1,
+          "text": "The bar chart below shows how households in a European country spent their weekly income in 1990 and in 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "question_type": "writing_task",
+          "correct_answer": "",
+          "options": [],
+          "explanation": "",
+          "word_limit": 150,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "Some children spend hours every day on their smartphones. Why is this the case? Is this a positive or negative trend?",
+          "question_type": "writing_task",
+          "correct_answer": "",
+          "options": [],
+          "explanation": "",
+          "word_limit": 250,
+          "model_answer": ""
+        }
+      ]
+    }
+  ]
+}

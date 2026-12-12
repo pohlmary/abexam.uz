@@ -1,0 +1,1880 @@
+{
+  "title": "IELTS Full Mock Test 20",
+  "description": "To‘liq IELTS Academic mock test: Listening, Reading va Writing.",
+  "exam_type": "mock",
+  "price": 0,
+  "duration_minutes": 170,
+  "is_active": true,
+  "sections": [
+    {
+      "title": "Listening",
+      "section_type": "listening",
+      "order": 1,
+      "duration_minutes": 40,
+      "audio_file": "../../TESTLAR/14/listening20.mp3",
+      "notes": {
+        "1": "<ul><li>Owners' name: Carol and Dave Marriott</li></ul>\n<p><strong>Aster Cottage</strong></p>\n<ul>\n<li>Available for week beginning [[1]]</li>\n<li>Cost for the week: $[[2]]</li>\n</ul>\n<p><strong>Periwinkle Cottage</strong></p>\n<ul>\n<li>The same price as Aster Cottage last year</li>\n<li>Part of a building that was first used as a [[3]]</li>\n<li>The living room leads out to the [[4]]</li>\n<li>View of the [[5]] from the bedroom</li>\n<li>Bring our own [[6]]</li>\n<li>Doesn't have a [[7]]</li>\n</ul>\n<p><strong>The town</strong></p>\n<ul>\n<li>The owner recommends the [[8]] restaurant</li>\n<li>The town is well known for its antique shops</li>\n</ul>\n<p><strong>Payment</strong></p>\n<ul>\n<li>Deposit: $[[9]]</li>\n<li>Deadline for final payment: final day of [[10]]</li>\n</ul>",
+        "31": "<p><strong>Aim of study</strong></p>\n<ul>\n<li>to find out what children laugh at in school and at home, e.g. the types of [[31]] told in the playground</li>\n<li>humour on television at home</li>\n</ul>\n<p><strong>Methods</strong></p>\n<ul>\n<li>Children were interviewed at school in small [[32]]</li>\n<li>A 'humour diary' was kept by some [[33]] for six months</li>\n</ul>\n<p><strong>Main findings</strong></p>\n<p>Children laugh:</p>\n<ul>\n<li>when they don't know what [[34]] to take</li>\n<li>when people do things which don't follow usual conventions</li>\n<li>when people, especially [[35]], look foolish</li>\n<li>In games and role plays, laughter is connected with the opportunity to be [[36]]</li>\n</ul>\n<p><strong>Other findings</strong></p>\n<ul>\n<li>What children find funny depends very little on their [[37]]</li>\n<li>There has been little [[38]] in children's humour</li>\n<li>Children still react positively to:\n<ul><li>humour shown in [[39]] in the media</li>\n<li>humour which is based on [[40]], since they know it's unreal</li></ul></li>\n</ul>"
+      },
+      "content": "",
+      "questions": [
+        {
+          "order": 1,
+          "text": "[Holiday rental] Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.\nAster Cottage: available for week beginning ___",
+          "question_type": "gap_fill",
+          "correct_answer": "14 September/September 14/14th September/September 14th/14th/14",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "Aster Cottage: cost for the week: $___",
+          "question_type": "gap_fill",
+          "correct_answer": "835",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 3,
+          "text": "Periwinkle Cottage: part of a building that was first used as a ___",
+          "question_type": "gap_fill",
+          "correct_answer": "school",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 4,
+          "text": "The living room leads out to the ___",
+          "question_type": "gap_fill",
+          "correct_answer": "deck",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 5,
+          "text": "View of the ___ from the bedroom",
+          "question_type": "gap_fill",
+          "correct_answer": "river",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 6,
+          "text": "Bring our own ___",
+          "question_type": "gap_fill",
+          "correct_answer": "towels",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 7,
+          "text": "Doesn't have a ___",
+          "question_type": "gap_fill",
+          "correct_answer": "garage",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 8,
+          "text": "The owner recommends the ___ restaurant",
+          "question_type": "gap_fill",
+          "correct_answer": "Chinese",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 9,
+          "text": "Deposit: $___",
+          "question_type": "gap_fill",
+          "correct_answer": "200",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 10,
+          "text": "Deadline for final payment: final day of ___",
+          "question_type": "gap_fill",
+          "correct_answer": "July",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 11,
+          "text": "[Working for Johnson Jones] Choose the correct letter, A, B or C.\nWhat does Mark say first attracts people to working for Johnson Jones?",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "the pay"
+            },
+            {
+              "key": "B",
+              "text": "the staff discount"
+            },
+            {
+              "key": "C",
+              "text": "the working hours"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 12,
+          "text": "Mark says the company is one of the country's most successful retailers because it",
+          "question_type": "mcq",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "is focused on long-term planning."
+            },
+            {
+              "key": "B",
+              "text": "provides excellent customer service."
+            },
+            {
+              "key": "C",
+              "text": "offers value for money."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 13,
+          "text": "Mark says that because Johnson Jones is a partnership, the staff",
+          "question_type": "mcq",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "are better trained."
+            },
+            {
+              "key": "B",
+              "text": "have better job security."
+            },
+            {
+              "key": "C",
+              "text": "are given more responsibility."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 14,
+          "text": "What is the typical annual bonus that partners receive?",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "8%"
+            },
+            {
+              "key": "B",
+              "text": "15%"
+            },
+            {
+              "key": "C",
+              "text": "20%"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 15,
+          "text": "To qualify for the leisure and holiday facilities, partners must have worked for the company for",
+          "question_type": "mcq",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "one year."
+            },
+            {
+              "key": "B",
+              "text": "six months."
+            },
+            {
+              "key": "C",
+              "text": "three months."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 16,
+          "text": "[Staff Holiday Centres] What information is given about each of the following staff holiday centres? Choose FIVE answers from the box, A-G.\nThe Grange",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "available for celebrations and parties"
+            },
+            {
+              "key": "B",
+              "text": "suitable for families with children"
+            },
+            {
+              "key": "C",
+              "text": "regularly used by senior management"
+            },
+            {
+              "key": "D",
+              "text": "also supplies food to the company's supermarkets"
+            },
+            {
+              "key": "E",
+              "text": "spa facilities available"
+            },
+            {
+              "key": "F",
+              "text": "similar to being in someone's home"
+            },
+            {
+              "key": "G",
+              "text": "good for short breaks"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 17,
+          "text": "Meadow House",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": "available for celebrations and parties"
+            },
+            {
+              "key": "B",
+              "text": "suitable for families with children"
+            },
+            {
+              "key": "C",
+              "text": "regularly used by senior management"
+            },
+            {
+              "key": "D",
+              "text": "also supplies food to the company's supermarkets"
+            },
+            {
+              "key": "E",
+              "text": "spa facilities available"
+            },
+            {
+              "key": "F",
+              "text": "similar to being in someone's home"
+            },
+            {
+              "key": "G",
+              "text": "good for short breaks"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 18,
+          "text": "Coombe Manor",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "available for celebrations and parties"
+            },
+            {
+              "key": "B",
+              "text": "suitable for families with children"
+            },
+            {
+              "key": "C",
+              "text": "regularly used by senior management"
+            },
+            {
+              "key": "D",
+              "text": "also supplies food to the company's supermarkets"
+            },
+            {
+              "key": "E",
+              "text": "spa facilities available"
+            },
+            {
+              "key": "F",
+              "text": "similar to being in someone's home"
+            },
+            {
+              "key": "G",
+              "text": "good for short breaks"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 19,
+          "text": "The Barn",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "available for celebrations and parties"
+            },
+            {
+              "key": "B",
+              "text": "suitable for families with children"
+            },
+            {
+              "key": "C",
+              "text": "regularly used by senior management"
+            },
+            {
+              "key": "D",
+              "text": "also supplies food to the company's supermarkets"
+            },
+            {
+              "key": "E",
+              "text": "spa facilities available"
+            },
+            {
+              "key": "F",
+              "text": "similar to being in someone's home"
+            },
+            {
+              "key": "G",
+              "text": "good for short breaks"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 20,
+          "text": "The Stable",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "available for celebrations and parties"
+            },
+            {
+              "key": "B",
+              "text": "suitable for families with children"
+            },
+            {
+              "key": "C",
+              "text": "regularly used by senior management"
+            },
+            {
+              "key": "D",
+              "text": "also supplies food to the company's supermarkets"
+            },
+            {
+              "key": "E",
+              "text": "spa facilities available"
+            },
+            {
+              "key": "F",
+              "text": "similar to being in someone's home"
+            },
+            {
+              "key": "G",
+              "text": "good for short breaks"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 21,
+          "text": "[The effect of music] Choose the correct letter, A, B or C.\nWhat is the topic of the research?",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "the effect of music on consumers"
+            },
+            {
+              "key": "B",
+              "text": "the effect of music on eating"
+            },
+            {
+              "key": "C",
+              "text": "the effect of music on the price of food"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 22,
+          "text": "The research found that in the restaurant",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "the music is played everywhere."
+            },
+            {
+              "key": "B",
+              "text": "the music is played at a uniform volume level."
+            },
+            {
+              "key": "C",
+              "text": "the music is played at a certain time."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 23,
+          "text": "The first few questions in the questionnaire are",
+          "question_type": "mcq",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "to understand people's taste in music."
+            },
+            {
+              "key": "B",
+              "text": "to clarify the research aim."
+            },
+            {
+              "key": "C",
+              "text": "to disguise the purpose of the survey."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 24,
+          "text": "The questions in the questionnaire came from",
+          "question_type": "mcq",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "a previous study."
+            },
+            {
+              "key": "B",
+              "text": "a professional dictionary."
+            },
+            {
+              "key": "C",
+              "text": "the student herself."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 25,
+          "text": "Choose TWO letters, A-E.\nWhat are the TWO main reasons given for choosing a restaurant?",
+          "question_type": "mcq",
+          "correct_answer": "A/E",
+          "options": [
+            {
+              "key": "A",
+              "text": "competitors nearby"
+            },
+            {
+              "key": "B",
+              "text": "environment"
+            },
+            {
+              "key": "C",
+              "text": "transport facilities"
+            },
+            {
+              "key": "D",
+              "text": "service"
+            },
+            {
+              "key": "E",
+              "text": "seat capacity"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 26,
+          "text": "Select the second answer.",
+          "question_type": "mcq",
+          "correct_answer": "A/E",
+          "options": [
+            {
+              "key": "A",
+              "text": "competitors nearby"
+            },
+            {
+              "key": "B",
+              "text": "environment"
+            },
+            {
+              "key": "C",
+              "text": "transport facilities"
+            },
+            {
+              "key": "D",
+              "text": "service"
+            },
+            {
+              "key": "E",
+              "text": "seat capacity"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 27,
+          "text": "What is people's attitude towards the following music? Choose FOUR answers from the box, A-F.\nno music",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "people will spend more money in the restaurant"
+            },
+            {
+              "key": "B",
+              "text": "people don't even notice the music"
+            },
+            {
+              "key": "C",
+              "text": "people will come back again"
+            },
+            {
+              "key": "D",
+              "text": "people don't think the restaurant is worth the price"
+            },
+            {
+              "key": "E",
+              "text": "people will leave the restaurant right after eating"
+            },
+            {
+              "key": "F",
+              "text": "people don't like the restaurant at all"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 28,
+          "text": "jazz",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "people will spend more money in the restaurant"
+            },
+            {
+              "key": "B",
+              "text": "people don't even notice the music"
+            },
+            {
+              "key": "C",
+              "text": "people will come back again"
+            },
+            {
+              "key": "D",
+              "text": "people don't think the restaurant is worth the price"
+            },
+            {
+              "key": "E",
+              "text": "people will leave the restaurant right after eating"
+            },
+            {
+              "key": "F",
+              "text": "people don't like the restaurant at all"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 29,
+          "text": "classical music",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "people will spend more money in the restaurant"
+            },
+            {
+              "key": "B",
+              "text": "people don't even notice the music"
+            },
+            {
+              "key": "C",
+              "text": "people will come back again"
+            },
+            {
+              "key": "D",
+              "text": "people don't think the restaurant is worth the price"
+            },
+            {
+              "key": "E",
+              "text": "people will leave the restaurant right after eating"
+            },
+            {
+              "key": "F",
+              "text": "people don't like the restaurant at all"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 30,
+          "text": "pop music",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "people will spend more money in the restaurant"
+            },
+            {
+              "key": "B",
+              "text": "people don't even notice the music"
+            },
+            {
+              "key": "C",
+              "text": "people will come back again"
+            },
+            {
+              "key": "D",
+              "text": "people don't think the restaurant is worth the price"
+            },
+            {
+              "key": "E",
+              "text": "people will leave the restaurant right after eating"
+            },
+            {
+              "key": "F",
+              "text": "people don't like the restaurant at all"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 31,
+          "text": "[Research on children's humour] Complete the notes. Write ONE WORD ONLY for each answer.\nthe types of ___ told in the playground",
+          "question_type": "gap_fill",
+          "correct_answer": "jokes",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 32,
+          "text": "Children were interviewed at school in small ___",
+          "question_type": "gap_fill",
+          "correct_answer": "groups",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 33,
+          "text": "A 'humour diary' was kept by some ___ for six months",
+          "question_type": "gap_fill",
+          "correct_answer": "parents",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 34,
+          "text": "when they don't know what ___ to take",
+          "question_type": "gap_fill",
+          "correct_answer": "action",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 35,
+          "text": "when people, especially ___, look foolish",
+          "question_type": "gap_fill",
+          "correct_answer": "adults",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 36,
+          "text": "laughter is connected with the opportunity to be ___",
+          "question_type": "gap_fill",
+          "correct_answer": "creative",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 37,
+          "text": "What children find funny depends very little on their ___",
+          "question_type": "gap_fill",
+          "correct_answer": "gender",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 38,
+          "text": "There has been little ___ in children's humour",
+          "question_type": "gap_fill",
+          "correct_answer": "change",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 39,
+          "text": "humour shown in ___ in the media",
+          "question_type": "gap_fill",
+          "correct_answer": "pictures",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 40,
+          "text": "humour which is based on ___, since they know it's unreal",
+          "question_type": "gap_fill",
+          "correct_answer": "danger",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "section_type": "reading",
+      "order": 2,
+      "duration_minutes": 60,
+      "notes": {
+        "6": "<p><strong>Reasons for:</strong></p>\n<ul><li>locks allowed canal boats to operate in regions that had [[6]]</li></ul>\n<p><strong>How locks operate:</strong></p>\n<ul>\n<li>a boat is shut in the [[7]] of the lock</li>\n<li>[[8]] open or close to raise or lower the level of the water</li>\n<li>water levels have to be [[9]] before the boat can exit</li>\n</ul>",
+        "24": "<p>Historical evidence seems to show that humans had common sleep patterns which were quite unlike today's eight hours of unbroken sleep each night. People habitually went to bed early, soon after [[24]], slept for a while, then woke up for a few hours of activity or perhaps to consider, for example, the meaning of their [[25]].</p>\n<p>There was little else to do at home in the dark, since what little means of lighting they had, such as using candles, was costly. In 16th-century Europe, people tended to stay at home at night because they feared [[26]] on largely unlit city streets. Once urban street lighting improved, night life in cities became popular, and recreational spots like coffee houses came to be considered fashionable. Consequently sleeping patterns also began to change.</p>"
+      },
+      "content": "<h2>The English canal system</h2><p>The development of a large inland water-transport network of rivers and canals in England in the 18th century was a direct result of the industrial revolution, which needed the support of an effective transport system. The use of inland water transport in England, where rivers are not large compared to elsewhere in Europe, may seem unexpected because no location in England is further than about 150 kilometres from the sea. Thus road transport would seem to have been more viable. However, the small size of rivers may have been an advantage. In the early 18th century, hydraulic technology was still in its infancy and the smaller scale of works necessary for canal and river navigations in England would certainly have made it easier for the engineers of the time to organise them and carry them out.</p><p>Another factor in favour of the development of water transport in England is that the roads of the period were insufficient in number and badly maintained, particularly in the steep hills and valleys of the north, and in general they were incapable of carrying the vast quantities of heavy materials needed to supply the growing demands of industry. Merchants who owned factories or who sold the goods produced needed cheap transport for raw materials and for finished products. It was the English merchants who paid for the construction of the first highly successful English canals, unlike many of the European canals, which were financed by the aristocracy.</p><p>By the second half of the 18th century, most of England&#x27;s canal system had been completed. Civil engineering had improved, and a few early canals which had had long, winding routes were made more direct, thus reducing the overall length of the canal. An additional engineering task was the building of locks, which enabled canals to be built in areas where there were hills. Locks basically acted as steps or lifts to raise or lower a boat from one canal level to another. When a boat was in the central chamber and both sets of lock gates were shut no water could enter or escape through the gates as they were totally waterproof. However, water could enter or leave the lock through the sluice gates. Sluice gates were located below the lock gates and could be opened to allow water to flood into the lock to raise a boat or to flood out of the lock to lower a boat. When the water levels both inside and outside the lock were equal, the lock gates in front of the boat could be opened and it could continue on its journey.</p><p>However, there were factors associated with the development of late-18th-century canals which were to cause continual problems for the entire system. To keep down costs, many canals and locks in industrial areas were constructed to small dimensions; often locks were as narrow as 2.15 metres wide. A consequence of this was that boats also had to be narrow. That there would be rapid growth in the amount of produce transported on canals was not appreciated by canal builders of this time. In contrast, canals leading to coastal rivers and ports were wider and had larger boats and locks (around 4.3 metres wide) than the canals in industrial areas. This lack of uniformity of size resulted in a fragmented transport system.</p><p>Many of the new canals planned in the 1790s were looked upon just as a means of making money by speculators. These people were not involved with local industries and sometimes lived in other parts of the country. They expected that canals would continue to be successful irrespective of where they were built. However, only a few of them were profitable. Those that were, were usually wide canals in northern England, where they provided a vital link between industry and transport. Many canals of this period were built in agricultural regions, but canals depend on industry for their supply of cargo and so these canals barely repaid their construction costs. By the early 19th century, most were unable to compete with the new railways. To reduce competition, railway companies purchased many of the canals but did not maintain them properly, so several were abandoned.</p><p>Inland water transport is no longer widely used in England, with most goods being carried by road. During the latter half of the 20th century, the GDI campaigned to increase national recognition of canals and the role they could play in recreation. It was a difficult task as many influential people in the community thought most canals were already virtually derelict and often parents tried to have them drained because they considered canals a danger to children. However, the increasing publicity which was being given to canals brought them to the attention of a wider and wider audience. Some people were interested in the historic aspects of canals. Because there had been so little investment in them, many canals had remained virtually unchanged from the days, 200 years previously, when they were built. Today, as a result of canal conservation and restoration, they are seen as places of both historical and environmental interest.</p><h2>The Myth of the Eight-hour Sleep</h2><p><strong>A</strong>&nbsp;&nbsp;We often worry about lying awake in the middle of the night - but it could be good for you. Indications from both science and history suggest that the eight-hour sleep may not be a natural or inborn pattern for humans. In the early 1990s, psychiatrist Thomas Wehr conducted research which implies just that.</p><p>Wehr kept a group of people in a darkened room for 14 hours a day for a month. It took some time for their sleep to regulate, but by the fourth week the subjects had settled into a very distinct sleeping pattern. First they slept for four hours, then woke for one or two hours before falling into a second four-hour sleep. Though sleep scientists were impressed by the implications of the study, the idea that we must sleep for eight consecutive hours persists amongst the general public.</p><p><strong>B</strong>&nbsp;&nbsp;In 2001, historian Roger Ekirch of Virginia Tech University in the US published a paper drawn from 16 years of research, revealing historical evidence that humans used to sleep in two distinct periods of time each night. Ekirch&#x27;s research found more than 500 references to a segmented sleeping pattern - in diaries, court records, medical books and literature, from the ancient Greeks to tribes in Nigeria. Much like Wehr&#x27;s findings, these references describe a first sleep which began not long following sunset. Then there was a waking period of one or two hours and after that a second sleep. During the waking period, people could be quite active. They sometimes got up and moved around the house, although most people stayed in bed, and perhaps read or wrote if they had enough money for candles. In many historic accounts, Ekirch found that people used the time that they were awake between periods of sleep to think about and attempt to analyse their dreams.</p><p>In his book, Evening&#x27;s Empire, historian Craig Koslofsky suggests an explanation for this divided sleep pattern in Europe. &#x27;Associations with night before the 17th century were not good,&#x27; he writes. He goes on to explain that the streets of the cities and towns at night were often populated by thieves or worse. The streets at night consequently scared many people. Even the wealthy, who could afford to light their way, had better things to spend their money on. There was no prestige or social value associated with staying up all night.</p><p><strong>C</strong>&nbsp;&nbsp;Ekirch found that references to the first and second sleep started to disappear during the late 17th century. The pattern began to alter first among the urban upper classes in northern Europe and, over the course of the next 200 years, began changing amongst the rest of Western society. By the 1920s, the idea of a first and second sleep had receded entirely from our social consciousness. Ekirch attributes the initial shift to improvements in street and home lighting.</p><p>In 1667, Paris became the first city in the world to light its streets, using wax candles in glass lamps. It was followed by another French city, Lille, in the same year and by Amsterdam in Holland two years later, where a much more efficient oil-powered lamp was developed. London didn&#x27;t light its streets until 1684, but by the end of the 17th century, more than 50 of Europe&#x27;s major towns and cities were lit at night. Coffee houses emerged as a fashionable phenomenon and many were open virtually around the clock. Going out at night became commonplace, and spending hours lying in bed was considered a waste of time. &#x27;People were becoming increasingly time-conscious and sensitive to efficiency, certainly before the 19th century,&#x27; says Ekirch. &#x27;But the Industrial Revolution intensified that attitude considerably.&#x27; Strong evidence of this shifting attitude is contained in a medical journal from 1829 which urged parents to force their children out of the pattern of first and second sleep.</p><p><strong>D</strong>&nbsp;&nbsp;Today, most people seem to have adapted quite well to the eight-hour sleep, but Ekirch believes many sleeping problems may have roots in the human body&#x27;s natural preference for divided sleep, as well as in difficulties caused by extended exposure to artificial light in the modern world. This could be the cause of a condition called sleep maintenance insomnia, where people wake during the night and have trouble getting back to sleep. The condition first appears in literature at the end of the 19th century, at the same time as accounts of interrupted sleep disappear.</p><p><strong>E</strong>&nbsp;&nbsp;Sleep psychologist Gregg Jacobs says that the idea that we must sleep for an extended period of time could be damaging if it makes people who wake up in the night anxious, as this anxiety can itself discourage sleep and is likely to affect waking life too. Jacobs suggests that the waking period between sleeps, when people simply rested and relaxed, could have played an important part in the human capacity to regulate stress naturally.</p><p>Russell Foster, a professor of circadian (body clock) neuroscience at Oxford University in the UK, shares this point of view. &#x27;Over 30% of the medical problems that doctors are faced with stem directly or indirectly from sleep. But sleep has been ignored in medical training, and there are very few centres where sleep is studied,&#x27; Foster says. He feels this needs to change.</p><h2>Music soothes and awes – and may help us heal</h2><p><em>Tapping into the brain&#x27;s ability to process music, researchers are using songs and sounds in novel ways</em></p><p>Dan Ellsey, 33, was sitting in his wheelchair, his virtually useless arms and weak torso strapped to the chair for safety. As we were introduced, he arched his back, grinned broadly, and aimed the power of his dark brown eyes at me, as if eye contact were his only means of transcending the prison of his body.</p><p>But it isn’t. In the last few years, Ellsey, who was born with cerebral palsy, has discovered another, almost miraculous way of expressing himself: composing music with a special computerized system called Hyperscore. For Ellsey, as for most human beings, music has an almost inexplicable power. It can rouse armies to battle, soothe babies to sleep, and communicate peaks of joy and depths of sorrow that mere words cannot.</p><p>Why evolution would have endowed our brains with the neural machinery to make music is a mystery. ‘It’s unclear why humans are so uniquely sensitive to music. Certainly, music shares many features with spoken language, and our brains are particularly developed to process the rapid tones and segments of sound that are common to both,’ said neurologist and author Dr Oliver Sacks, whose latest book is Musicophilia: Tales of Music and the Brain. ‘Some researchers,’ he added in an e-mail interview, ‘think that in primitive cultures, music and speech were not distinct. Other researchers debate which came first in evolution, speech or song.’ What is clear is that the brain is abundantly wired to process music.</p><p>Scientists at the Montreal Neurological Institute and Hospital, for instance, have found dramatic evidence on brain scans that the chills, or visceral feelings of awe, that people report when listening to their favourite music are real. Reactions to music appear to vary greatly. Music that a person likes, but not music that is disliked, activates the higher thinking centers in the brain’s cortex and, perhaps more importantly, the ‘ancient circuitry, the motivation and reward system,’ according to experimental psychologist Robert Zatorre, a member of the Montreal team. This primeval part of the brain also governs basic drives such as hunger, thirst and sex, suggesting that the brain may consider music on a par with them.</p><p>Music has the power not just to awe but also to heal. If a person has a stroke on the left side of the brain, where the speech centers in most people are, that ‘wipes out a major part of communication,’ said Dr Gottfried Schlaug, chief of the Cerebrovascular Disorder Division and Stroke Recovery Laboratory at Beth Israel Deaconess Medical Center. But if the right side, where a lot of music is processed, is intact, some stroke patients can use melodic intonation therapy, which involves singing using two tones relatively close in pitch, to communicate. Schlaug’s research suggests that with intensive therapy, some patients can even move from this two-tone singing back to actual speech.</p><p>Stroke patients with gait problems also profit from music therapy. At the Center for Biomedical Research in Music at Colorado State University in Fort Collins, director Michael Thaut and his team have shown that people who are partially paralyzed on one side of the body can be retrained to walk faster and in a more coordinated way if they practice walking rhythmically, cued by music or a metronome. Combining rhythmic training with physical therapy also helps stroke patients recover gait faster. ‘Music helps us organize our movement,’ said Kathleen Howland, a music therapist who teaches at Lesley University in Cambridge in the USA. In fact, researchers have found that auditory signals are more powerful than visual signals in coordinating movement in healthy people.</p><p>Patients undergoing colonoscopy seem to feel less pain and need fewer sedative drugs if they listen to music during the procedure, according to several studies. But not all studies have been so clear-cut. A 2007 review by the Cochrane Collaboration, a nonprofit, international organization that evaluates medical research, pooled data from 51 pain studies and concluded that, although listening to music can reduce the intensity of pain and the need for narcotic drugs, the benefit, overall, was small.</p><p>A number of studies, however, show that music therapy can reduce pain, such as a 2001 study on burn patients, whose burns must be frequently scraped to reduce dead tissue. Music therapy may improve mental state and functioning in people with schizophrenia, and communication in children with autistic spectrum disorders, according to Cochrane reviews. Babies, as any parent knows, clearly respond to music. Premature infants who listen to lullabies learn to suck better and gain more weight than those who don’t get music therapy. Deforia Lane, director of music therapy at the University Hospitals Ireland Cancer Center in Cleveland, has found an improvement in immune response among hospitalized children who played, sang and created music, compared with children who did not get music therapy. Indeed, the list of potential benefits from music therapy seems long. And for people such as Ellsey, the benefits can be nothing short of liberating.</p>",
+      "questions": [
+        {
+          "order": 1,
+          "text": "[The English canal system] Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\nLarger rivers would have made the work of 18th-century hydraulic engineers more difficult.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "Merchants refused to pay the high costs associated with road transport.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 3,
+          "text": "18th-century European and English canals were funded differently.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 4,
+          "text": "Canals were narrower in some places than in others.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 5,
+          "text": "The GDI tried to get support for canal closures.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 6,
+          "text": "[Canal locks] Complete the notes. Choose NO MORE THAN TWO WORDS from the passage for each answer.\nlocks allowed canal boats to operate in regions that had ___",
+          "question_type": "gap_fill",
+          "correct_answer": "hills",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 7,
+          "text": "a boat is shut in the ___ of the lock",
+          "question_type": "gap_fill",
+          "correct_answer": "central chamber",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 8,
+          "text": "___ open or close to raise or lower the level of the water",
+          "question_type": "gap_fill",
+          "correct_answer": "sluice gates",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 9,
+          "text": "water levels have to be ___ before the boat can exit",
+          "question_type": "gap_fill",
+          "correct_answer": "equal",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 10,
+          "text": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\nWhich group of people from outside the local community saw canals as a way of getting rich?",
+          "question_type": "gap_fill",
+          "correct_answer": "speculators",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 11,
+          "text": "In which geographical area did the canals make more money?",
+          "question_type": "gap_fill",
+          "correct_answer": "northern England",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 12,
+          "text": "What were the wrong kinds of areas to build profitable canals in?",
+          "question_type": "gap_fill",
+          "correct_answer": "agricultural regions/agricultural",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 13,
+          "text": "Who bought the canals that were not making a profit?",
+          "question_type": "gap_fill",
+          "correct_answer": "railway companies",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 14,
+          "text": "[The Myth of the Eight-hour Sleep] Choose the correct heading for each section from the list of headings.\nSection A",
+          "question_type": "matching",
+          "correct_answer": "vii",
+          "options": [
+            {
+              "key": "i",
+              "text": "Historical reasons why interrupted sleep became uncommon"
+            },
+            {
+              "key": "ii",
+              "text": "Brain structures involved in sleep patterns"
+            },
+            {
+              "key": "iii",
+              "text": "Potential health issues related to sleep"
+            },
+            {
+              "key": "iv",
+              "text": "Famous cases in literature of sleep problems"
+            },
+            {
+              "key": "v",
+              "text": "An analysis of old documents to discover sleep patterns"
+            },
+            {
+              "key": "vi",
+              "text": "Biological and environmental factors preventing people from falling asleep again"
+            },
+            {
+              "key": "vii",
+              "text": "Scientific evidence that divided sleep is a natural phenomenon"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 15,
+          "text": "Section B",
+          "question_type": "matching",
+          "correct_answer": "v",
+          "options": [
+            {
+              "key": "i",
+              "text": "Historical reasons why interrupted sleep became uncommon"
+            },
+            {
+              "key": "ii",
+              "text": "Brain structures involved in sleep patterns"
+            },
+            {
+              "key": "iii",
+              "text": "Potential health issues related to sleep"
+            },
+            {
+              "key": "iv",
+              "text": "Famous cases in literature of sleep problems"
+            },
+            {
+              "key": "v",
+              "text": "An analysis of old documents to discover sleep patterns"
+            },
+            {
+              "key": "vi",
+              "text": "Biological and environmental factors preventing people from falling asleep again"
+            },
+            {
+              "key": "vii",
+              "text": "Scientific evidence that divided sleep is a natural phenomenon"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 16,
+          "text": "Section C",
+          "question_type": "matching",
+          "correct_answer": "i",
+          "options": [
+            {
+              "key": "i",
+              "text": "Historical reasons why interrupted sleep became uncommon"
+            },
+            {
+              "key": "ii",
+              "text": "Brain structures involved in sleep patterns"
+            },
+            {
+              "key": "iii",
+              "text": "Potential health issues related to sleep"
+            },
+            {
+              "key": "iv",
+              "text": "Famous cases in literature of sleep problems"
+            },
+            {
+              "key": "v",
+              "text": "An analysis of old documents to discover sleep patterns"
+            },
+            {
+              "key": "vi",
+              "text": "Biological and environmental factors preventing people from falling asleep again"
+            },
+            {
+              "key": "vii",
+              "text": "Scientific evidence that divided sleep is a natural phenomenon"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 17,
+          "text": "Section D",
+          "question_type": "matching",
+          "correct_answer": "vi",
+          "options": [
+            {
+              "key": "i",
+              "text": "Historical reasons why interrupted sleep became uncommon"
+            },
+            {
+              "key": "ii",
+              "text": "Brain structures involved in sleep patterns"
+            },
+            {
+              "key": "iii",
+              "text": "Potential health issues related to sleep"
+            },
+            {
+              "key": "iv",
+              "text": "Famous cases in literature of sleep problems"
+            },
+            {
+              "key": "v",
+              "text": "An analysis of old documents to discover sleep patterns"
+            },
+            {
+              "key": "vi",
+              "text": "Biological and environmental factors preventing people from falling asleep again"
+            },
+            {
+              "key": "vii",
+              "text": "Scientific evidence that divided sleep is a natural phenomenon"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 18,
+          "text": "Section E",
+          "question_type": "matching",
+          "correct_answer": "iii",
+          "options": [
+            {
+              "key": "i",
+              "text": "Historical reasons why interrupted sleep became uncommon"
+            },
+            {
+              "key": "ii",
+              "text": "Brain structures involved in sleep patterns"
+            },
+            {
+              "key": "iii",
+              "text": "Potential health issues related to sleep"
+            },
+            {
+              "key": "iv",
+              "text": "Famous cases in literature of sleep problems"
+            },
+            {
+              "key": "v",
+              "text": "An analysis of old documents to discover sleep patterns"
+            },
+            {
+              "key": "vi",
+              "text": "Biological and environmental factors preventing people from falling asleep again"
+            },
+            {
+              "key": "vii",
+              "text": "Scientific evidence that divided sleep is a natural phenomenon"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 19,
+          "text": "Match each statement with the correct researcher, A-E. NB You may use any letter more than once.\nIn certain historical periods, the threat of criminal danger led to segmented sleep.",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thomas Wehr"
+            },
+            {
+              "key": "B",
+              "text": "Roger Ekirch"
+            },
+            {
+              "key": "C",
+              "text": "Craig Koslofsky"
+            },
+            {
+              "key": "D",
+              "text": "Gregg Jacobs"
+            },
+            {
+              "key": "E",
+              "text": "Russell Foster"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 20,
+          "text": "Physicians should learn more about treating people with sleeping difficulties.",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thomas Wehr"
+            },
+            {
+              "key": "B",
+              "text": "Roger Ekirch"
+            },
+            {
+              "key": "C",
+              "text": "Craig Koslofsky"
+            },
+            {
+              "key": "D",
+              "text": "Gregg Jacobs"
+            },
+            {
+              "key": "E",
+              "text": "Russell Foster"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 21,
+          "text": "Historically, when people experienced interrupted sleep, they used the waking periods at night for different activities.",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thomas Wehr"
+            },
+            {
+              "key": "B",
+              "text": "Roger Ekirch"
+            },
+            {
+              "key": "C",
+              "text": "Craig Koslofsky"
+            },
+            {
+              "key": "D",
+              "text": "Gregg Jacobs"
+            },
+            {
+              "key": "E",
+              "text": "Russell Foster"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 22,
+          "text": "Technological changes in Europe made people more likely to sleep through the night.",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thomas Wehr"
+            },
+            {
+              "key": "B",
+              "text": "Roger Ekirch"
+            },
+            {
+              "key": "C",
+              "text": "Craig Koslofsky"
+            },
+            {
+              "key": "D",
+              "text": "Gregg Jacobs"
+            },
+            {
+              "key": "E",
+              "text": "Russell Foster"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 23,
+          "text": "The belief that humans should have a long continuous sleep can be psychologically harmful.",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thomas Wehr"
+            },
+            {
+              "key": "B",
+              "text": "Roger Ekirch"
+            },
+            {
+              "key": "C",
+              "text": "Craig Koslofsky"
+            },
+            {
+              "key": "D",
+              "text": "Gregg Jacobs"
+            },
+            {
+              "key": "E",
+              "text": "Russell Foster"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 24,
+          "text": "[Historical patterns of interrupted sleep] Complete the summary. Choose ONE WORD ONLY from the passage for each answer.\nPeople habitually went to bed early, soon after ___",
+          "question_type": "gap_fill",
+          "correct_answer": "sunset",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 25,
+          "text": "to consider, for example, the meaning of their ___",
+          "question_type": "gap_fill",
+          "correct_answer": "dreams",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 26,
+          "text": "people tended to stay at home at night because they feared ___ on largely unlit city streets",
+          "question_type": "gap_fill",
+          "correct_answer": "thieves",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 27,
+          "text": "[Music soothes and awes] Do the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\nDan Ellsey has been able to communicate through music since he was very young.",
+          "question_type": "mcq",
+          "correct_answer": "NO",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 28,
+          "text": "Armies respond to music that is loud and rhythmic.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 29,
+          "text": "Researchers have determined why people react so emotionally to music.",
+          "question_type": "mcq",
+          "correct_answer": "NO",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 30,
+          "text": "Both music and speech are composed of sound segments.",
+          "question_type": "mcq",
+          "correct_answer": "YES",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 31,
+          "text": "It is clear that song developed more quickly than speech.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 32,
+          "text": "Emotional reactions to music have been scientifically demonstrated.",
+          "question_type": "mcq",
+          "correct_answer": "YES",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 33,
+          "text": "Choose the correct letter, A, B, C or D.\nAccording to the article, music stimulates higher brain activity when it",
+          "question_type": "mcq",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "provokes hunger."
+            },
+            {
+              "key": "B",
+              "text": "requires thought."
+            },
+            {
+              "key": "C",
+              "text": "is soothing."
+            },
+            {
+              "key": "D",
+              "text": "is pleasing."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 34,
+          "text": "According to Dr Schlaug's research, some stroke patients may regain speech if",
+          "question_type": "mcq",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "they practise making sounds that are close together."
+            },
+            {
+              "key": "B",
+              "text": "they reactivate the left side of the brain."
+            },
+            {
+              "key": "C",
+              "text": "they receive music therapy daily."
+            },
+            {
+              "key": "D",
+              "text": "they listen to tunes in groups."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 35,
+          "text": "According to the Cochrane Collaboration review, some research into the link between music and pain relief suggests",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "the value of music is underestimated."
+            },
+            {
+              "key": "B",
+              "text": "the value of music may be limited."
+            },
+            {
+              "key": "C",
+              "text": "more studies are needed in these areas."
+            },
+            {
+              "key": "D",
+              "text": "patients welcome this research."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 36,
+          "text": "Complete each sentence with the correct ending, A-H.\nBurn victims who receive music therapy",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": "rely less on drugs."
+            },
+            {
+              "key": "B",
+              "text": "get heavier."
+            },
+            {
+              "key": "C",
+              "text": "exhibit improved social interaction."
+            },
+            {
+              "key": "D",
+              "text": "experience psychological benefits."
+            },
+            {
+              "key": "E",
+              "text": "sleep more soundly."
+            },
+            {
+              "key": "F",
+              "text": "suffer less discomfort."
+            },
+            {
+              "key": "G",
+              "text": "accept their situation more easily."
+            },
+            {
+              "key": "H",
+              "text": "have stronger resistance to disease."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 37,
+          "text": "People with schizophrenia who receive music therapy",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "rely less on drugs."
+            },
+            {
+              "key": "B",
+              "text": "get heavier."
+            },
+            {
+              "key": "C",
+              "text": "exhibit improved social interaction."
+            },
+            {
+              "key": "D",
+              "text": "experience psychological benefits."
+            },
+            {
+              "key": "E",
+              "text": "sleep more soundly."
+            },
+            {
+              "key": "F",
+              "text": "suffer less discomfort."
+            },
+            {
+              "key": "G",
+              "text": "accept their situation more easily."
+            },
+            {
+              "key": "H",
+              "text": "have stronger resistance to disease."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 38,
+          "text": "Autistic children who receive music therapy",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "rely less on drugs."
+            },
+            {
+              "key": "B",
+              "text": "get heavier."
+            },
+            {
+              "key": "C",
+              "text": "exhibit improved social interaction."
+            },
+            {
+              "key": "D",
+              "text": "experience psychological benefits."
+            },
+            {
+              "key": "E",
+              "text": "sleep more soundly."
+            },
+            {
+              "key": "F",
+              "text": "suffer less discomfort."
+            },
+            {
+              "key": "G",
+              "text": "accept their situation more easily."
+            },
+            {
+              "key": "H",
+              "text": "have stronger resistance to disease."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 39,
+          "text": "Premature babies who receive music therapy",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "rely less on drugs."
+            },
+            {
+              "key": "B",
+              "text": "get heavier."
+            },
+            {
+              "key": "C",
+              "text": "exhibit improved social interaction."
+            },
+            {
+              "key": "D",
+              "text": "experience psychological benefits."
+            },
+            {
+              "key": "E",
+              "text": "sleep more soundly."
+            },
+            {
+              "key": "F",
+              "text": "suffer less discomfort."
+            },
+            {
+              "key": "G",
+              "text": "accept their situation more easily."
+            },
+            {
+              "key": "H",
+              "text": "have stronger resistance to disease."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 40,
+          "text": "Hospitalised children who receive music therapy",
+          "question_type": "matching",
+          "correct_answer": "H",
+          "options": [
+            {
+              "key": "A",
+              "text": "rely less on drugs."
+            },
+            {
+              "key": "B",
+              "text": "get heavier."
+            },
+            {
+              "key": "C",
+              "text": "exhibit improved social interaction."
+            },
+            {
+              "key": "D",
+              "text": "experience psychological benefits."
+            },
+            {
+              "key": "E",
+              "text": "sleep more soundly."
+            },
+            {
+              "key": "F",
+              "text": "suffer less discomfort."
+            },
+            {
+              "key": "G",
+              "text": "accept their situation more easily."
+            },
+            {
+              "key": "H",
+              "text": "have stronger resistance to disease."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "section_type": "writing",
+      "order": 3,
+      "duration_minutes": 60,
+      "image": "images/mock_test_20_task1.jpg",
+      "content": "",
+      "questions": [
+        {
+          "order": 1,
+          "text": "The pie graphs below show the result of a survey of children's activities. The first graph shows the cultural and leisure activities that boys participate in, whereas the second graph shows the activities in which the girls participate. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "question_type": "writing_task",
+          "correct_answer": "",
+          "options": [],
+          "explanation": "",
+          "word_limit": 150,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "Some believe that tackling environmental issues should be managed by a global organisation instead of being handled individually by national governments. Do you agree or disagree with this belief?",
+          "question_type": "writing_task",
+          "correct_answer": "",
+          "options": [],
+          "explanation": "",
+          "word_limit": 250,
+          "model_answer": ""
+        }
+      ]
+    }
+  ]
+}

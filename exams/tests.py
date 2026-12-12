@@ -500,6 +500,51 @@ class SeedTestlar7Tests(TestCase):
                 self.assertContains(resp, '<div class="notes-table-wrap"><table class="notes-table">')
                 self.assertContains(resp, '<div class="notes-box-title">Ohope Holiday Park: Accommodation</div>', html=True)
 
+    def test_seed_testlar14_full_mocks(self):
+        """TESTLAR/14 supplies Mock Tests 19 and 20."""
+        from django.core.management import call_command
+
+        expected = {
+            19: {'audio': 'listening19.mp3', 'titles': ('Rubber', 'Decision Fatigue', 'The Pirahã people of Brazil'),
+                 'listening_notes': {'1', '31'}, 'reading_notes': {'7', '20', '33'}},
+            20: {'audio': 'listening20.mp3', 'titles': ('The English canal system', 'The Myth of the Eight-hour Sleep', 'Music soothes and awes'),
+                 'listening_notes': {'1', '31'}, 'reading_notes': {'6', '24'}},
+        }
+        for number, spec in expected.items():
+            call_command('seed_cambridge', file=f'data/cambridge/ielts_full_mock_test_{number}.json', stdout=io.StringIO())
+            exam = Exam.objects.get(title=f'IELTS Full Mock Test {number}')
+            listening, reading, writing = exam.sections.order_by('order')
+            self.assertEqual(listening.questions.count(), 40)
+            self.assertEqual(reading.questions.count(), 40)
+            self.assertEqual(writing.questions.count(), 2)
+            self.assertEqual(reading.content.count('<h2>'), 3)
+            for title in spec['titles']:
+                self.assertIn(title, reading.content)
+            self.assertNotIn('<p></p>', reading.content)
+            self.assertTrue(listening.audio_file.name.endswith(spec['audio']))
+            self.assertEqual(set(listening.extra_data['notes']), spec['listening_notes'])
+            self.assertEqual(set(reading.extra_data['notes']), spec['reading_notes'])
+            for section in (listening, reading):
+                orders = set(section.questions.values_list('order', flat=True))
+                for template in section.extra_data['notes'].values():
+                    for gap in re.findall(r'\[\[(\d+)\]\]', template):
+                        self.assertIn(int(gap), orders)
+                # Every question has a key.
+                self.assertFalse(section.questions.filter(correct_answer='').exists())
+            self.assertTrue(writing.image)
+
+        listening19 = Exam.objects.get(title='IELTS Full Mock Test 19').sections.get(order=1)
+        self.assertIn('11', listening19.extra_data['question_images'])
+
+        user = User.objects.create_user('student14', password='pw')
+        self.client.force_login(user)
+        for number in (19, 20):
+            exam = Exam.objects.get(title=f'IELTS Full Mock Test {number}')
+            mark_exam_unlocked(user.pk, exam.pk)
+            resp = self.client.get(reverse('exams:take_exam', args=[exam.pk]))
+            self.assertEqual(resp.status_code, 200)
+            self.assertNotRegex(resp.content.decode(), r'\[\[\d+\]\]')
+
 
 class QuestionHeadingTests(TestCase):
     """Guruh nomi va ko'rsatmasi ("[Title] Instructions\\n…") 1-savol matniga
