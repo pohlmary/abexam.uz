@@ -1,0 +1,160 @@
+{% comment %}
+Dashboard'dagi Yangi yil banneri: 1-yanvargacha teskari sanoq, yarim tunda
+(va keyin har kirishda bir marta) salyut.  Sanoq Toshkent vaqti (UTC+5)
+bo'yicha; yil JS'da hisoblanadi, dekabrda kelasi yil (2027) chiqadi.
+{% endcomment %}
+{% now "md" as ny_md %}
+{% if ny_md >= "1201" or ny_md <= "0114" %}
+<style>
+    .ny-banner {
+        position: relative; overflow: hidden;
+        display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+        padding: 22px 28px; border-radius: 20px; color: #fff;
+        background:
+            radial-gradient(60% 120% at 0% 0%, rgba(255, 213, 79, .22), transparent 60%),
+            radial-gradient(70% 140% at 100% 100%, rgba(211, 47, 47, .45), transparent 60%),
+            linear-gradient(135deg, #0b1d3a, #13284f 55%, #1d1240);
+    }
+    .ny-banner::before {
+        /* Mayda yulduzchalar. */
+        content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .55;
+        background-image:
+            radial-gradient(1.5px 1.5px at 12% 30%, #fff, transparent), radial-gradient(1px 1px at 28% 75%, #fff, transparent),
+            radial-gradient(1.5px 1.5px at 47% 18%, #fff, transparent), radial-gradient(1px 1px at 63% 62%, #fff, transparent),
+            radial-gradient(1.5px 1.5px at 81% 24%, #fff, transparent), radial-gradient(1px 1px at 92% 80%, #fff, transparent);
+    }
+    .ny-left { position: relative; display: flex; align-items: center; gap: 18px; min-width: 0; }
+    .ny-year {
+        font-size: clamp(2.6rem, 6vw, 3.6rem); font-weight: 800; line-height: 1; letter-spacing: -0.04em;
+        background: linear-gradient(180deg, #fff6c9, #ffd54f 45%, #ff9f43);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+        filter: drop-shadow(0 2px 12px rgba(255, 196, 0, .35));
+    }
+    .ny-title { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px; }
+    .ny-title svg { width: 18px; height: 18px; color: #ffd54f; }
+    .ny-sub { font-size: 13.5px; color: rgba(255, 255, 255, .75); margin-top: 4px; max-width: 46ch; }
+    .ny-count { position: relative; display: flex; gap: 8px; }
+    .ny-count div {
+        min-width: 62px; padding: 10px 8px; border-radius: 12px; text-align: center;
+        background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14);
+        font-variant-numeric: tabular-nums;
+    }
+    .ny-count b { display: block; font-size: 22px; font-weight: 700; line-height: 1.1; }
+    .ny-count small { font-size: 10.5px; color: rgba(255, 255, 255, .65); text-transform: uppercase; letter-spacing: .06em; }
+    .ny-fire-btn {
+        position: relative; display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+        padding: 10px 16px; border-radius: 12px; border: 1px solid rgba(255, 213, 79, .45);
+        background: rgba(255, 213, 79, .14); color: #ffe082; font: inherit; font-size: 13.5px; font-weight: 600;
+    }
+    .ny-fire-btn:hover { background: rgba(255, 213, 79, .24); }
+    .ny-fire-btn svg { width: 16px; height: 16px; }
+    .ny-count[hidden] { display: none; }
+    #nyFireworks { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 9992; pointer-events: none; }
+    @media (max-width: 640px) {
+        .ny-banner { padding: 18px; }
+        .ny-count div { min-width: 0; flex: 1; }
+        .ny-count { width: 100%; }
+    }
+</style>
+<section class="ny-banner" id="nyBanner">
+    <div class="ny-left">
+        <div class="ny-year" id="nyYear">2027</div>
+        <div>
+            <div class="ny-title"><i data-lucide="sparkles"></i><span id="nyTitle">Yangi yil yaqinlashmoqda!</span></div>
+            <p class="ny-sub" id="nySub">AbExam jamoasi sizni kirib kelayotgan Yangi yil bilan tabriklaydi. Yangi yilda yangi band sari!</p>
+        </div>
+    </div>
+    <div class="ny-count" id="nyCount" aria-live="off">
+        <div><b data-k="d">0</b><small>kun</small></div>
+        <div><b data-k="h">00</b><small>soat</small></div>
+        <div><b data-k="m">00</b><small>daqiqa</small></div>
+        <div><b data-k="s">00</b><small>soniya</small></div>
+    </div>
+    <button type="button" class="ny-fire-btn" id="nyFireBtn"><i data-lucide="party-popper"></i> Salyut!</button>
+</section>
+<canvas id="nyFireworks" aria-hidden="true"></canvas>
+<script>
+(function () {
+    var now = new Date();
+    // Toshkent vaqti (UTC+5) bo'yicha joriy oy va yil.
+    var tk = new Date(now.getTime() + (now.getTimezoneOffset() + 300) * 60000);
+    var year = tk.getMonth() === 11 ? tk.getFullYear() + 1 : tk.getFullYear();
+    var target = new Date(Date.UTC(year, 0, 1, 0, 0, 0) - 5 * 3600 * 1000);
+    document.getElementById('nyYear').textContent = year;
+
+    var count = document.getElementById('nyCount');
+    var btn = document.getElementById('nyFireBtn');
+    var cells = {};
+    count.querySelectorAll('b').forEach(function (b) { cells[b.dataset.k] = b; });
+    function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+    var celebrated = false;
+    function celebrate(burst) {
+        count.hidden = true;
+        document.getElementById('nyTitle').textContent = year + '-yil muborak!';
+        document.getElementById('nySub').textContent = "Yangi yilda yangi marralar: orzu qilgan bandingizga erishishingizni tilaymiz!";
+        if (burst) fireworks(7000);
+        celebrated = true;
+    }
+    function tick() {
+        var left = target - Date.now();
+        if (left <= 0) {
+            if (!celebrated) {
+                // Yarim tunda sahifa ochiq bo'lsa yoki sessiyada birinchi kirishda salyut.
+                var seen = sessionStorage.getItem('abNyFire') === String(year);
+                sessionStorage.setItem('abNyFire', String(year));
+                celebrate(!seen);
+            }
+            return;
+        }
+        var s = Math.floor(left / 1000);
+        cells.d.textContent = Math.floor(s / 86400);
+        cells.h.textContent = pad(Math.floor(s % 86400 / 3600));
+        cells.m.textContent = pad(Math.floor(s % 3600 / 60));
+        cells.s.textContent = pad(s % 60);
+        setTimeout(tick, 1000 - Date.now() % 1000);
+    }
+
+    // Salyut: bir necha portlash, har biri rangli uchqunlar to'plami.
+    var canvas = document.getElementById('nyFireworks');
+    var ctx = canvas.getContext('2d');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var sparks = [], until = 0, raf = 0, nextBurst = 0;
+    var palette = ['#ffd54f', '#ff5252', '#4fc3f7', '#69f0ae', '#e040fb', '#ffffff'];
+    function burst() {
+        var x = innerWidth * (0.15 + Math.random() * 0.7), y = innerHeight * (0.12 + Math.random() * 0.35);
+        var c = palette[Math.floor(Math.random() * palette.length)];
+        for (var i = 0; i < 70; i++) {
+            var a = Math.PI * 2 * i / 70, v = 1.5 + Math.random() * 3.2;
+            sparks.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, c: c });
+        }
+    }
+    function draw(t) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        if (t < until && t > nextBurst) { burst(); nextBurst = t + 350 + Math.random() * 500; }
+        for (var i = sparks.length - 1; i >= 0; i--) {
+            var p = sparks[i];
+            p.x += p.vx; p.y += p.vy; p.vy += 0.045; p.vx *= 0.985; p.vy *= 0.985; p.life -= 0.012;
+            if (p.life <= 0) { sparks.splice(i, 1); continue; }
+            ctx.globalAlpha = p.life;
+            ctx.fillStyle = p.c;
+            ctx.beginPath(); ctx.arc(p.x, p.y, 2.2, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+        if (t < until || sparks.length) raf = requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+    function fireworks(ms) {
+        if (reduce) return;
+        canvas.width = innerWidth; canvas.height = innerHeight;
+        var t = performance.now();
+        until = t + ms; nextBurst = t;
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(draw);
+    }
+
+    btn.addEventListener('click', function () { fireworks(4500); });
+    tick();
+})();
+</script>
+{% endif %}

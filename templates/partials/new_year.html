@@ -1,0 +1,146 @@
+{% comment %}
+Yangi yil bezagi: qor va girlyanda. Faqat 1-dekabrdan 14-yanvargacha
+chiqadi; foydalanuvchi qorni tepadagi tugma bilan o'chirib qo'yishi mumkin
+(localStorage "abNoSnow").  Imtihon topshirish sahifasi base.html'dan
+meros olmaydi, shuning uchun u yerda chiqmaydi.
+{% endcomment %}
+{% now "md" as ny_md %}
+{% if ny_md >= "1201" or ny_md <= "0114" %}
+<style>
+    .ny-garland {
+        position: fixed; top: 0; left: 0; right: 0; height: 16px;
+        z-index: 9991; pointer-events: none; overflow: hidden;
+    }
+    .ny-garland::before {
+        /* The wire: a shallow scallop between bulbs. */
+        content: ""; position: absolute; inset: -14px 0 auto 0; height: 22px;
+        background: radial-gradient(28px 14px at 22px 0, transparent 13px, rgba(120, 120, 120, .55) 13.5px, transparent 15px) 0 0 / 44px 22px repeat-x;
+    }
+    .ny-garland span {
+        position: absolute; top: 5px; width: 7px; height: 10px; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+        background: var(--c); box-shadow: 0 0 8px 2px var(--c);
+        animation: nyBlink 1.6s ease-in-out infinite; animation-delay: var(--d);
+    }
+    .ny-garland span::before {
+        content: ""; position: absolute; top: -3px; left: 1.5px; width: 4px; height: 4px; border-radius: 1px; background: #555;
+    }
+    @keyframes nyBlink { 0%, 100% { opacity: 1; } 50% { opacity: .35; box-shadow: none; } }
+    #nySnow { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 9990; pointer-events: none; }
+    .ny-snow-toggle { position: relative; }
+    .ny-snow-toggle.off::after {
+        content: ""; position: absolute; left: 50%; top: 50%; width: 22px; height: 2px; border-radius: 2px;
+        background: currentColor; transform: translate(-50%, -50%) rotate(-45deg);
+    }
+    @media (prefers-reduced-motion: reduce) { .ny-garland span { animation: none; } }
+    @media print { .ny-garland, #nySnow { display: none; } }
+</style>
+<div class="ny-garland" aria-hidden="true"></div>
+<canvas id="nySnow" aria-hidden="true"></canvas>
+<script>
+(function () {
+    // Girlyanda: ekran kengligiga qarab chiroqchalar.
+    var g = document.querySelector('.ny-garland');
+    var colors = ['#ff4d4d', '#ffd54f', '#4fc3f7', '#81c784', '#ce93d8'];
+    function lay() {
+        g.querySelectorAll('span').forEach(function (s) { s.remove(); });
+        for (var x = 18, i = 0; x < window.innerWidth; x += 44, i++) {
+            var s = document.createElement('span');
+            s.style.left = x + 'px';
+            s.style.setProperty('--c', colors[i % colors.length]);
+            s.style.setProperty('--d', (i % 3) * 0.5 + 's');
+            g.appendChild(s);
+        }
+    }
+    lay();
+    window.addEventListener('resize', lay);
+
+    // Qor.
+    var canvas = document.getElementById('nySnow');
+    var ctx = canvas.getContext('2d');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var flakes = [], running = false, raf = 0, w = 0, h = 0;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    function size() {
+        w = window.innerWidth; h = window.innerHeight;
+        canvas.width = w * dpr; canvas.height = h * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    function flake(top) {
+        return {
+            x: Math.random() * w, y: top ? -10 : Math.random() * h,
+            r: 1 + Math.random() * 2.6, vy: 0.35 + Math.random() * 0.9,
+            sway: Math.random() * Math.PI * 2, o: 0.45 + Math.random() * 0.5
+        };
+    }
+    function seed() {
+        var n = w < 700 ? 40 : 90;
+        flakes = [];
+        for (var i = 0; i < n; i++) flakes.push(flake(false));
+    }
+    // Oq fonda oq qor ko'rinmaydi: fon yorug' bo'lsa qor kulrang-havorang.
+    var light = false, tickN = 0;
+    function bgIsLight() {
+        var els = [document.body, document.documentElement];
+        for (var i = 0; i < els.length; i++) {
+            var m = getComputedStyle(els[i]).backgroundColor.match(/[\d.]+/g);
+            if (m && (m.length < 4 || +m[3] > 0)) return (0.299 * m[0] + 0.587 * m[1] + 0.114 * m[2]) > 150;
+        }
+        return true;
+    }
+    function frame() {
+        ctx.clearRect(0, 0, w, h);
+        if (tickN++ % 60 === 0) light = bgIsLight();
+        for (var i = 0; i < flakes.length; i++) {
+            var f = flakes[i];
+            f.sway += 0.01;
+            f.y += f.vy;
+            f.x += Math.sin(f.sway) * 0.4;
+            if (f.y > h + 5) flakes[i] = flake(true);
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            ctx.fillStyle = light ? 'rgba(150, 180, 210,' + f.o + ')' : 'rgba(255, 255, 255,' + f.o + ')';
+            ctx.fill();
+        }
+        raf = requestAnimationFrame(frame);
+    }
+    function start() {
+        if (running || reduce) return;
+        running = true; canvas.style.display = '';
+        size(); seed(); frame();
+    }
+    function stop() {
+        running = false; cancelAnimationFrame(raf);
+        ctx.clearRect(0, 0, w, h); canvas.style.display = 'none';
+    }
+    var off = localStorage.getItem('abNoSnow') === '1';
+    if (!off) start(); else canvas.style.display = 'none';
+    window.addEventListener('resize', function () { if (running) { size(); seed(); } });
+    document.addEventListener('visibilitychange', function () {
+        if (document.hidden) { cancelAnimationFrame(raf); }
+        else if (running) { frame(); }
+    });
+
+    // Tepadagi panelga qorni yoqish/o'chirish tugmasi.
+    var actions = document.querySelector('.top-actions');
+    if (actions && !reduce) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'top-icon-btn ny-snow-toggle' + (off ? ' off' : '');
+        b.innerHTML = '<i data-lucide="snowflake" style="width: 19px;"></i>';
+        function label() {
+            var t = running ? "Qorni o'chirish" : 'Qorni yoqish';
+            b.title = t; b.setAttribute('aria-label', t);
+        }
+        label();
+        b.addEventListener('click', function () {
+            if (running) { stop(); localStorage.setItem('abNoSnow', '1'); b.classList.add('off'); }
+            else { localStorage.removeItem('abNoSnow'); b.classList.remove('off'); start(); }
+            label();
+        });
+        actions.insertBefore(b, actions.firstChild);
+        if (window.lucide) lucide.createIcons();
+    }
+})();
+</script>
+{% endif %}
