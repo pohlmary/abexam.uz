@@ -203,7 +203,7 @@ def start_thread(user, other):
     key = f'chat_requests:{user.pk}'
     cache.add(key, 0, 86400)
     try:
-        limit = MAX_REQUESTS_PER_DAY_PREMIUM if user.is_premium else MAX_REQUESTS_PER_DAY
+        limit = MAX_REQUESTS_PER_DAY_PREMIUM if user.has_premium else MAX_REQUESTS_PER_DAY
         if cache.incr(key) > limit and not user.is_staff:
             return None, "Bugun juda ko'p so'rov yubordingiz, ertaga urinib ko'ring"
     except ValueError:

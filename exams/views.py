@@ -281,7 +281,7 @@ class TakeExamView(LoginRequiredMixin, DetailView):
             return redirect('exams:exam_detail', pk=exam.pk)
         # Noted as paid at the start, so a Premium that runs out during the
         # exam cannot reject the submit at the end.
-        if exam.price > 0 and request.user.is_premium:
+        if exam.price > 0 and request.user.has_premium:
             mark_exam_paid(request.user.pk, exam.pk)
         if exam.price > 0 and not exam_is_paid(request.user.pk, exam.pk):
             # A Django session write only persists at the end of the

@@ -4,7 +4,7 @@ import io
 import json
 import logging
 import re
-from datetime import timedelta
+from datetime import datetime, time, timedelta
 from decimal import Decimal, InvalidOperation
 from itertools import groupby
 from pathlib import Path
@@ -2938,6 +2938,12 @@ def site_settings(request):
                 settings_obj.premium_price, settings_obj.premium_days = price, days
         except (InvalidOperation, ValueError):
             pass  # a blank or broken field keeps the current price
+        # "Premium hammaga bepul" aksiyasi: tanlangan kun oxirigacha.
+        free_until = parse_date(request.POST.get('premium_free_until', '').strip() or '')
+        settings_obj.premium_free_until = (
+            timezone.make_aware(datetime.combine(free_until + timedelta(days=1), time.min))
+            if free_until else None
+        )
         settings_obj.maintenance_message = request.POST.get('maintenance_message', '').strip()
         settings_obj.save()
         log_action(request, 'settings', 'Sayt sozlamalari', reverse('system:settings'))

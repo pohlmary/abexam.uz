@@ -28,6 +28,9 @@ class SiteSettings(models.Model):
     telegram_work_alerts = models.BooleanField(default=True)
     premium_price = models.DecimalField(max_digits=10, decimal_places=2, default=99000)
     premium_days = models.PositiveIntegerField(default=30)
+    # Aksiya: shu vaqtgacha AB Premium imkoniyatlari (pullik testlar, lichka
+    # limiti) hammaga bepul ochiq.  Bo'sh bo'lsa aksiya yo'q.
+    premium_free_until = models.DateTimeField(null=True, blank=True)
     chat_dm_enabled = models.BooleanField(default=True, help_text="AbChat'da talabalar lichkaga yoza oladi")
     updated_at = models.DateTimeField(auto_now=True)
 
@@ -53,6 +56,18 @@ class SiteSettings(models.Model):
     def save(self, *args, **kwargs):
         super().save(*args, **kwargs)
         cache.set(self._CACHE_KEY, self, 300)
+
+    @property
+    def premium_free_now(self):
+        return bool(self.premium_free_until and self.premium_free_until > timezone.now())
+
+    @property
+    def premium_free_last_day(self):
+        """The promo runs to the end of this (local) day: premium_free_until
+        is the midnight after it."""
+        if not self.premium_free_until:
+            return None
+        return timezone.localtime(self.premium_free_until - timedelta(microseconds=1)).date()
 
 
 class Notification(models.Model):

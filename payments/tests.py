@@ -100,6 +100,48 @@ class PremiumTests(TestCase):
         self.user.refresh_from_db()
         self.assertEqual(self.user.balance, Decimal('90000'))
 
+    def _free_premium_until(self, when):
+        settings_obj = SiteSettings.get()
+        settings_obj.premium_free_until = when
+        settings_obj.save()
+        cache.clear()
+
+    def test_free_premium_promo_opens_paid_exams_for_everyone(self):
+        exam = self._paid_exam()
+        self._free_premium_until(timezone.now() + timedelta(days=3))
+        self.assertTrue(self.user.has_premium)
+        self.assertFalse(self.user.is_premium)  # no badge: that stays with paid Premium
+        response = self.client.get(reverse('exams:take_exam', args=[exam.pk]))
+        self.assertEqual(response.status_code, 200)
+        self.user.refresh_from_db()
+        self.assertEqual(self.user.balance, Decimal('120000'))
+        self.assertContains(self.client.get(reverse('exams:exam_detail', args=[exam.pk])), "Yangi yil sovg'asi")
+
+    def test_free_premium_promo_ends_on_its_date(self):
+        exam = self._paid_exam()
+        self._free_premium_until(timezone.now() - timedelta(minutes=1))
+        self.assertFalse(self.user.has_premium)
+        self.client.get(reverse('exams:take_exam', args=[exam.pk]))
+        self.user.refresh_from_db()
+        self.assertEqual(self.user.balance, Decimal('90000'))
+
+    def test_admin_sets_free_premium_date_in_settings(self):
+        admin = User.objects.create_superuser('root', password='pw')
+        self.client.force_login(admin)
+        url = reverse('system:settings')
+        self.client.post(url, {'site_name': 'AbExam', 'premium_price': '99000', 'premium_days': '30',
+                               'premium_free_until': '2027-01-14'})
+        cache.clear()
+        settings_obj = SiteSettings.get()
+        # Runs to the end of 14 January, Tashkent time.
+        self.assertEqual(timezone.localtime(settings_obj.premium_free_until).isoformat(), '2027-01-15T00:00:00+05:00')
+        self.assertContains(self.client.get(url), 'value="2027-01-14"')
+        # Saving again keeps the same day; clearing the field ends the promo.
+        self.client.post(url, {'site_name': 'AbExam', 'premium_price': '99000', 'premium_days': '30',
+                               'premium_free_until': ''})
+        cache.clear()
+        self.assertIsNone(SiteSettings.get().premium_free_until)
+
     def test_staff_can_give_and_cancel(self):
         self.client.force_login(self.boss)
         url = reverse('panel:user_premium', args=[self.user.pk])

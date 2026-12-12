@@ -67,6 +67,16 @@ class User(AbstractUser):
         return bool(self.premium_until and self.premium_until > timezone.now())
 
     @property
+    def has_premium(self):
+        """Premium perks are open: a paid/granted Premium, or the site-wide
+        free Premium promo (SiteSettings.premium_free_until).  The badge and
+        the support-queue priority stay with is_premium."""
+        if self.is_premium:
+            return True
+        from core.models import SiteSettings
+        return SiteSettings.get().premium_free_now
+
+    @property
     def premium_days_left(self):
         if not self.is_premium:
             return 0

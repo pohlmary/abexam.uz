@@ -56,6 +56,7 @@
       <div>
         <h1>AB Premium <i class=lc-premium></i></h1>
         <p>Barcha testlar va qo'shimcha imkoniyatlar bitta obunada</p>
+        {% if site_settings.premium_free_now and not user.is_premium %}<div class="pm-active" style="margin-top:10px"><i class=lc-gift></i>Yangi yil sovg'asi: {{ site_settings.premium_free_last_day|date:"j-F" }}gacha barcha testlar hammaga bepul!</div>{% endif %}
         {% if user.is_premium %}<div class="pm-active" style="margin-top:10px"><i class=lc-check></i>Faol · {{ user.premium_until|date:"d M Y" }} gacha ({{ user.premium_days_left }} kun)</div>{% endif %}
       </div>
     </div>

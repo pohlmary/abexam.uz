@@ -501,7 +501,7 @@
         </a>
         <a href="{% url 'premium' %}" class="dash-link">
             <div class="dash-stat-icon tone-violet"><i data-lucide="gem" style="width:20px;"></i></div>
-            <div class="txt"><b>AB Premium</b><span>{% if user.is_premium %}Faol · {{ user.premium_days_left }} kun{% else %}Barcha testlar va galochka{% endif %}</span></div>
+            <div class="txt"><b>AB Premium</b><span>{% if user.is_premium %}Faol · {{ user.premium_days_left }} kun{% elif site_settings.premium_free_now %}Yangi yil sovg'asi: {{ site_settings.premium_free_last_day|date:"j-F" }}gacha bepul{% else %}Barcha testlar va galochka{% endif %}</span></div>
             <i data-lucide="chevron-right" class="chev" style="width:18px;"></i>
         </a>
     </section>

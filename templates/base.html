@@ -575,7 +575,7 @@
                     <div style="width: 20px; height: 20px; border: 1px solid var(--border-color); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
                         <i data-lucide="zap" style="width: 12px; color: var(--text-color);"></i>
                     </div>
-                    <span>{% if user.is_premium %}Premium · {{ user.premium_days_left }} kun{% else %}AB Premium olish{% endif %}</span>
+                    <span>{% if user.is_premium %}Premium · {{ user.premium_days_left }} kun{% elif site_settings.premium_free_now %}Premium bepul · Yangi yil{% else %}AB Premium olish{% endif %}</span>
                 </div>
                 <i data-lucide="chevron-right" style="width: 14px; color: #666;"></i>
             </a>

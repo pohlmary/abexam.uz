@@ -83,6 +83,11 @@
       <div class="form-group"><label class="form-label">Narxi (so'm)</label><input class="form-input" type="number" min="0" step="1000" name="premium_price" value="{{ settings.premium_price|floatformat:0 }}"></div>
       <div class="form-group"><label class="form-label">Muddati (kun)</label><input class="form-input" type="number" min="1" name="premium_days" value="{{ settings.premium_days }}"></div>
     </div>
+    <div class="form-group" style="margin-top:8px">
+      <label class="form-label">Hammaga bepul (aksiya) — shu kun oxirigacha</label>
+      <input class="form-input" type="date" name="premium_free_until" value="{% if settings.premium_free_last_day %}{{ settings.premium_free_last_day|date:'Y-m-d' }}{% endif %}" style="max-width:220px">
+      <p style="font-size:12px;color:var(--muted);margin-top:6px">{% if settings.premium_free_now %}Hozir faol: pullik testlar va lichka limiti hammaga ochiq.{% else %}Bo'sh qoldirilsa aksiya yo'q.{% endif %} Galochka va ustuvor yordam faqat Premium sotib olganlarda qoladi.</p>
+    </div>
   </div>
 
   <div class="card" style="margin-bottom:20px">

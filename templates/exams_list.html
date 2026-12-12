@@ -84,8 +84,8 @@
       <span><i data-lucide="help-circle" style="width:13px"></i>{{ exam.total_questions }} savol</span>
     </div>
     <div class="exam-footer">
-      <span class="{% if exam.price == 0 %}price-free{% else %}price-paid{% endif %}">
-        {% if exam.price == 0 %}Bepul{% else %}{{ exam.price|som }} so'm{% endif %}
+      <span class="{% if exam.price == 0 or site_settings.premium_free_now %}price-free{% else %}price-paid{% endif %}">
+        {% if exam.price == 0 %}Bepul{% elif site_settings.premium_free_now %}<s style="opacity:.55;font-weight:500">{{ exam.price|som }}</s> Bepul{% else %}{{ exam.price|som }} so'm{% endif %}
       </span>
       <a href="{% url 'exams:exam_detail' exam.id %}" class="btn-start">Boshlash →</a>
     </div>
